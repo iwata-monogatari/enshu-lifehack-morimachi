@@ -267,15 +267,7 @@ def build() -> str:
 <body class="hub home">
 <!-- PART:header:START -->{PARTS['header']}<!-- PART:header:END -->
 <main><div class="wrap">
-<aside class="home-festival" aria-label="森町の紅葉特集">
-<a class="home-festival-link" href="/discover/morimachi-autumn-leaves-townwide-guide/" data-track-click="home_morimachi_autumn_feature">
-<span class="home-festival-copy"><span class="home-festival-kicker"><span aria-hidden="true">🍁</span> 森町の秋特集</span>
-<strong>森町の紅葉<br>2026</strong>
-<span class="home-festival-desc"><b>11月下旬が見頃の目安</b><br>小國神社と大洞院、町全体の色づきを比べて選ぶ。</span>
-<span class="home-festival-button">紅葉特集を見る <span aria-hidden="true">→</span></span>
-<small>色づきは年によって変わります。撮影日と公式の最新案内をご確認ください<br>写真：nubobo（CC BY 2.0）</small></span>
-<img src="/discover/morimachi-autumn-leaves-townwide-guide/cover.svg" width="1200" height="630" fetchpriority="high" decoding="async" alt="紅葉に囲まれた小國神社の宮川と朱色の橋（写真）">
-</a></aside>
+
 <section class="hero">
 <figure class="hero-visual">
 <picture>
@@ -290,6 +282,16 @@ def build() -> str:
 <p class="lead">住民票、税金、ごみ、子育て、介護、空き家、おくやみ、防災。
 森町ライフハックは、<b>静岡県周智郡森町（遠州森町）</b>の暮らしと手続きを整理する案内サイトです。
 <b>森町公式サイトではありません</b>。公式情報を整理し、最後は必ず公式ページへご案内します。</p>
+{(ROOT / "parts" / "photo-finder.html").read_text(encoding="utf-8")}
+<aside class="home-festival" aria-label="森町の紅葉特集">
+<a class="home-festival-link" href="/discover/morimachi-autumn-leaves-townwide-guide/" data-track-click="home_morimachi_autumn_feature">
+<span class="home-festival-copy"><span class="home-festival-kicker"><span aria-hidden="true">🍁</span> 森町の秋特集</span>
+<strong>森町の紅葉<br>2026</strong>
+<span class="home-festival-desc"><b>11月下旬が見頃の目安</b><br>小國神社と大洞院、町全体の色づきを比べて選ぶ。</span>
+<span class="home-festival-button">紅葉特集を見る <span aria-hidden="true">→</span></span>
+<small>色づきは年によって変わります。撮影日と公式の最新案内をご確認ください<br>写真：nubobo（CC BY 2.0）</small></span>
+<img src="/discover/morimachi-autumn-leaves-townwide-guide/cover.svg" width="1200" height="630" fetchpriority="high" decoding="async" alt="紅葉に囲まれた小國神社の宮川と朱色の橋（写真）">
+</a></aside>
 {home_section()}
 <div class="home-shortcuts" aria-label="読み物とよくある質問">
 <a class="home-blog-shortcut" href="/blog/20261001-morimachi-jirogaki-chokubaijo/" data-track-click="home_jirogaki">

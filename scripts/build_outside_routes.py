@@ -117,7 +117,7 @@ def render(slug, icon, title, lead):
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="canonical" href="https://morimachi.enshu-lifehack.com/for/{slug}/">
 <!-- PART:head-css:START -->{parts['head-css']}<!-- PART:head-css:END -->{CSS}</head><body class="hub">
 <!-- PART:header:START -->{parts['header']}<!-- PART:header:END --><main><div class="wrap outside-page">
-<p class="breadcrumb"><a href="/">森町ライフハック</a> ／ 町外からのご利用</p><header class="outside-hero"><p class="outside-kicker"><span aria-hidden="true">{icon}</span> 静岡県周智郡森町</p><h1>{title}</h1><p class="lead">{lead}</p><p>町外に住む方も、近くの方も。今の用事に合う案内からお進みください。</p></header>
+<p class="breadcrumb"><a href="/">森町ライフハック</a> ／ 町外からのご利用</p><header class="outside-hero"><p class="outside-kicker"><span aria-hidden="true">{icon}</span> 静岡県周智郡森町</p><h1>{title}</h1>{(ROOT / "parts" / "visit-guide-photo.html").read_text(encoding="utf-8") if slug == "visit" else ""}<p class="lead">{lead}</p><p>町外に住む方も、近くの方も。今の用事に合う案内からお進みください。</p></header>
 {content(slug)}<section><h2>ほかの目的で森町を調べる</h2><div class="outside-grid">{others}</div></section>
 <p class="outside-note">案内の編集：2026年10月26日。制度・販売・交通の確認日は各記事に掲載しています。森町公式サイトではありません。</p>
 </div></main><!-- PART:footer:START -->{parts['footer']}<!-- PART:footer:END --></body></html>'''

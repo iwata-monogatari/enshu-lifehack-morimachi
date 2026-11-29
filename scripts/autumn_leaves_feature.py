@@ -152,6 +152,7 @@ def render(row: dict, parts: dict, count: int) -> str:
 <article class="al-spot">
 <div class="al-spot-banner" aria-hidden="true"><span>山あいの禅寺</span></div>
 <div class="al-spot-body"><h3>大洞院</h3>
+<figure class="guide-photo"><img src="/assets/guide-photos/fl-11414332263.webp" alt="広がる枝の下に石灯籠や石碑が並び、その向こうに山の木々がのぞく。" width="480" height="320" loading="lazy" decoding="async"><figcaption><strong>大洞院、秋の境内</strong><a href="https://www.flickr.com/photos/nubobo/11414332263/">nubobo</a> ／ <a href="https://creativecommons.org/licenses/by/2.0/deed.en">CC BY 2.0</a></figcaption></figure>
 <p class="al-spot-key">禅寺参拝 ＋ 山あいの境内</p>
 <p>曹洞宗の禅寺。山あいの静かな境内で、紅葉と「森の石松」の伝承に触れられます。</p>
 <ul class="al-points"><li>静けさの中で過ごす秋</li><li>森の石松の伝承</li><li>食事・トイレは町なかで先に</li></ul></div></article>
