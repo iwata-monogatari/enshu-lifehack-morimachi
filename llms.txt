@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（526本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（530本）
 
 ### 新着記事
 
+- 2026-11-30 [森町を語る会｜町民の声が総合計画へ届く場](https://morimachi.enshu-lifehack.com/blog/20261130-morimachi-katarukai/)
+- 2026-11-30 [森の石松まつり｜3年に1度の大祭と仮装行列](https://morimachi.enshu-lifehack.com/blog/20261130-morimachi-ishimatsu-matsuri/)
+- 2026-11-30 [北海道森町との交流｜同名の町と続く物産と訪問](https://morimachi.enshu-lifehack.com/blog/20261130-morimachi-hokkaido-koryu/)
+- 2026-11-30 [もりまち議会だよりの読み方｜審議結果と一般質問](https://morimachi.enshu-lifehack.com/blog/20261130-morimachi-gikai-dayori/)
 - 2026-11-29 [森町立図書館のおはなし会｜第3日曜とブックスタート](https://morimachi.enshu-lifehack.com/blog/20261129-morimachi-toshokan-ohanashi/)
 - 2026-11-29 [森町のマイナンバーカード専用窓口｜役場1階で完結](https://morimachi.enshu-lifehack.com/blog/20261129-morimachi-mynumber-madoguchi/)
 - 2026-11-29 [森町の健康づくり講演会｜睡眠と心の健康を学ぶ](https://morimachi.enshu-lifehack.com/blog/20261129-morimachi-kenko-koenkai/)
@@ -55,10 +59,6 @@
 - 2026-11-28 [森町の戦没者追悼式と平和祈念式｜8月に次世代へつなぐ](https://morimachi.enshu-lifehack.com/blog/20261128-morimachi-senbotsu-heiwa/)
 - 2026-11-28 [森町の江東区民まつり出展とふるさと交流会｜東京で伝える小京都](https://morimachi.enshu-lifehack.com/blog/20261128-morimachi-koto-koryu/)
 - 2026-11-28 [森町合併70周年の記念行事｜式典と松井冬子の記念講演](https://morimachi.enshu-lifehack.com/blog/20261128-morimachi-gappei-70/)
-- 2026-11-27 [森町の省エネ家電買替補助｜対象7品目と予算増額の経過](https://morimachi.enshu-lifehack.com/blog/20261127-morimachi-shoene-kaden/)
-- 2026-11-27 [森町の民間連携｜静岡産業大学の包括連携とドローン協定](https://morimachi.enshu-lifehack.com/blog/20261127-morimachi-minkatsu-renkei/)
-- 2026-11-27 [森町の子育て応援手当｜児童1人2万円は申請不要が原則](https://morimachi.enshu-lifehack.com/blog/20261127-morimachi-kosodate-ouen/)
-- 2026-11-27 [森町の一宮最終処分場が閉鎖｜直接搬入は磐田市の施設へ](https://morimachi.enshu-lifehack.com/blog/20261127-morimachi-ichinomiya-shobunjo/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
