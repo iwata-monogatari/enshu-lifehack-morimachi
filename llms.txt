@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（530本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（534本）
 
 ### 新着記事
 
+- 2026-12-01 [森町役場の窓口キャッシュレス決済｜12月1日開始](https://morimachi.enshu-lifehack.com/blog/20261201-morimachi-madoguchi-cashless/)
+- 2026-12-01 [年末の交通安全県民運動｜12月15日から31日](https://morimachi.enshu-lifehack.com/blog/20261201-morimachi-kotsu-anzen/)
+- 2026-12-01 [森町の学校体育館もオンライン予約へ｜令和9年3月開始](https://morimachi.enshu-lifehack.com/blog/20261201-morimachi-gakko-yoyaku/)
+- 2026-12-01 [森町消防出初式｜文化会館で迎える新年の消防行事](https://morimachi.enshu-lifehack.com/blog/20261201-morimachi-dezome/)
 - 2026-11-30 [森町を語る会｜町民の声が総合計画へ届く場](https://morimachi.enshu-lifehack.com/blog/20261130-morimachi-katarukai/)
 - 2026-11-30 [森の石松まつり｜3年に1度の大祭と仮装行列](https://morimachi.enshu-lifehack.com/blog/20261130-morimachi-ishimatsu-matsuri/)
 - 2026-11-30 [北海道森町との交流｜同名の町と続く物産と訪問](https://morimachi.enshu-lifehack.com/blog/20261130-morimachi-hokkaido-koryu/)
@@ -55,10 +59,6 @@
 - 2026-11-29 [森町のマイナンバーカード専用窓口｜役場1階で完結](https://morimachi.enshu-lifehack.com/blog/20261129-morimachi-mynumber-madoguchi/)
 - 2026-11-29 [森町の健康づくり講演会｜睡眠と心の健康を学ぶ](https://morimachi.enshu-lifehack.com/blog/20261129-morimachi-kenko-koenkai/)
 - 2026-11-29 [森町総合体育館のトレーニング室とランニングコース](https://morimachi.enshu-lifehack.com/blog/20261129-morimachi-arena-training/)
-- 2026-11-28 [静岡県市町対抗駅伝の森町代表｜12人がタスキをつなぐ](https://morimachi.enshu-lifehack.com/blog/20261128-morimachi-shichou-ekiden/)
-- 2026-11-28 [森町の戦没者追悼式と平和祈念式｜8月に次世代へつなぐ](https://morimachi.enshu-lifehack.com/blog/20261128-morimachi-senbotsu-heiwa/)
-- 2026-11-28 [森町の江東区民まつり出展とふるさと交流会｜東京で伝える小京都](https://morimachi.enshu-lifehack.com/blog/20261128-morimachi-koto-koryu/)
-- 2026-11-28 [森町合併70周年の記念行事｜式典と松井冬子の記念講演](https://morimachi.enshu-lifehack.com/blog/20261128-morimachi-gappei-70/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
