@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（534本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（538本）
 
 ### 新着記事
 
+- 2026-12-02 [森町の確定申告は予約制｜会場で受け付けない申告](https://morimachi.enshu-lifehack.com/blog/20261202-morimachi-shinkoku-yoyaku/)
+- 2026-12-02 [森町の年末年始の休み｜文化会館・体育施設・望月プラザ](https://morimachi.enshu-lifehack.com/blog/20261202-morimachi-nenmatsu-nenchi/)
+- 2026-12-02 [望月プラザ（もりの湯）｜保健福祉センターの大浴場](https://morimachi.enshu-lifehack.com/blog/20261202-morimachi-mochizuki-plaza/)
+- 2026-12-02 [森町のマンホールカード｜役場で受け取る配布の案内](https://morimachi.enshu-lifehack.com/blog/20261202-morimachi-manhole-card/)
 - 2026-12-01 [森町役場の窓口キャッシュレス決済｜12月1日開始](https://morimachi.enshu-lifehack.com/blog/20261201-morimachi-madoguchi-cashless/)
 - 2026-12-01 [年末の交通安全県民運動｜12月15日から31日](https://morimachi.enshu-lifehack.com/blog/20261201-morimachi-kotsu-anzen/)
 - 2026-12-01 [森町の学校体育館もオンライン予約へ｜令和9年3月開始](https://morimachi.enshu-lifehack.com/blog/20261201-morimachi-gakko-yoyaku/)
@@ -55,10 +59,6 @@
 - 2026-11-30 [森の石松まつり｜3年に1度の大祭と仮装行列](https://morimachi.enshu-lifehack.com/blog/20261130-morimachi-ishimatsu-matsuri/)
 - 2026-11-30 [北海道森町との交流｜同名の町と続く物産と訪問](https://morimachi.enshu-lifehack.com/blog/20261130-morimachi-hokkaido-koryu/)
 - 2026-11-30 [もりまち議会だよりの読み方｜審議結果と一般質問](https://morimachi.enshu-lifehack.com/blog/20261130-morimachi-gikai-dayori/)
-- 2026-11-29 [森町立図書館のおはなし会｜第3日曜とブックスタート](https://morimachi.enshu-lifehack.com/blog/20261129-morimachi-toshokan-ohanashi/)
-- 2026-11-29 [森町のマイナンバーカード専用窓口｜役場1階で完結](https://morimachi.enshu-lifehack.com/blog/20261129-morimachi-mynumber-madoguchi/)
-- 2026-11-29 [森町の健康づくり講演会｜睡眠と心の健康を学ぶ](https://morimachi.enshu-lifehack.com/blog/20261129-morimachi-kenko-koenkai/)
-- 2026-11-29 [森町総合体育館のトレーニング室とランニングコース](https://morimachi.enshu-lifehack.com/blog/20261129-morimachi-arena-training/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
