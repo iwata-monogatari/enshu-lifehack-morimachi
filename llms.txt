@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（542本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（546本）
 
 ### 新着記事
 
+- 2026-12-04 [森町お達者度向上活動認定証｜団体と店舗の認定](https://morimachi.enshu-lifehack.com/blog/20261204-morimachi-otassha-nintei/)
+- 2026-12-04 [森町の生ごみ処理機補助｜設置でクルポの特典も](https://morimachi.enshu-lifehack.com/blog/20261204-morimachi-namagomi-shoriki/)
+- 2026-12-04 [森町の期日前投票｜町民生活センター1階で8時半から](https://morimachi.enshu-lifehack.com/blog/20261204-morimachi-kijitsuzen-senkyo/)
+- 2026-12-04 [森町の介護マーク｜包括支援センターで受け取る](https://morimachi.enshu-lifehack.com/blog/20261204-morimachi-kaigo-mark/)
 - 2026-12-03 [森町の総合防災訓練｜11月15日・15会場24訓練](https://morimachi.enshu-lifehack.com/blog/20261203-morimachi-sogobosai/)
 - 2026-12-03 [パソコン・携帯電話の役場回収｜森町の小型家電](https://morimachi.enshu-lifehack.com/blog/20261203-morimachi-kogata-kaden/)
 - 2026-12-03 [森町の冬の火災予防｜令和7年は8件・前年より5件増](https://morimachi.enshu-lifehack.com/blog/20261203-morimachi-kasai-yobo/)
@@ -55,10 +59,6 @@
 - 2026-12-02 [森町の年末年始の休み｜文化会館・体育施設・望月プラザ](https://morimachi.enshu-lifehack.com/blog/20261202-morimachi-nenmatsu-nenchi/)
 - 2026-12-02 [望月プラザ（もりの湯）｜保健福祉センターの大浴場](https://morimachi.enshu-lifehack.com/blog/20261202-morimachi-mochizuki-plaza/)
 - 2026-12-02 [森町のマンホールカード｜役場で受け取る配布の案内](https://morimachi.enshu-lifehack.com/blog/20261202-morimachi-manhole-card/)
-- 2026-12-01 [森町役場の窓口キャッシュレス決済｜12月1日開始](https://morimachi.enshu-lifehack.com/blog/20261201-morimachi-madoguchi-cashless/)
-- 2026-12-01 [年末の交通安全県民運動｜12月15日から31日](https://morimachi.enshu-lifehack.com/blog/20261201-morimachi-kotsu-anzen/)
-- 2026-12-01 [森町の学校体育館もオンライン予約へ｜令和9年3月開始](https://morimachi.enshu-lifehack.com/blog/20261201-morimachi-gakko-yoyaku/)
-- 2026-12-01 [森町消防出初式｜文化会館で迎える新年の消防行事](https://morimachi.enshu-lifehack.com/blog/20261201-morimachi-dezome/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
