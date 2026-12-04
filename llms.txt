@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（546本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（550本）
 
 ### 新着記事
 
+- 2026-12-05 [森町観光協会レンタサイクル｜電動アシストで巡る](https://morimachi.enshu-lifehack.com/blog/20261205-morimachi-rentacycle/)
+- 2026-12-05 [森町の介護予防教室｜集う教室と自宅の体操](https://morimachi.enshu-lifehack.com/blog/20261205-morimachi-kaigoyobo-kyoshitsu/)
+- 2026-12-05 [森町の情報公開制度｜公文書の開示請求の進め方](https://morimachi.enshu-lifehack.com/blog/20261205-morimachi-johokokai-seido/)
+- 2026-12-05 [森町の証明書コンビニ交付｜1通200円で6時半から](https://morimachi.enshu-lifehack.com/blog/20261205-morimachi-convenience-shomei/)
 - 2026-12-04 [森町お達者度向上活動認定証｜団体と店舗の認定](https://morimachi.enshu-lifehack.com/blog/20261204-morimachi-otassha-nintei/)
 - 2026-12-04 [森町の生ごみ処理機補助｜設置でクルポの特典も](https://morimachi.enshu-lifehack.com/blog/20261204-morimachi-namagomi-shoriki/)
 - 2026-12-04 [森町の期日前投票｜町民生活センター1階で8時半から](https://morimachi.enshu-lifehack.com/blog/20261204-morimachi-kijitsuzen-senkyo/)
@@ -55,10 +59,6 @@
 - 2026-12-03 [パソコン・携帯電話の役場回収｜森町の小型家電](https://morimachi.enshu-lifehack.com/blog/20261203-morimachi-kogata-kaden/)
 - 2026-12-03 [森町の冬の火災予防｜令和7年は8件・前年より5件増](https://morimachi.enshu-lifehack.com/blog/20261203-morimachi-kasai-yobo/)
 - 2026-12-03 [森町の地域防災の日｜12月6日午前8時の訓練](https://morimachi.enshu-lifehack.com/blog/20261203-morimachi-chiiki-bosai/)
-- 2026-12-02 [森町の確定申告は予約制｜会場で受け付けない申告](https://morimachi.enshu-lifehack.com/blog/20261202-morimachi-shinkoku-yoyaku/)
-- 2026-12-02 [森町の年末年始の休み｜文化会館・体育施設・望月プラザ](https://morimachi.enshu-lifehack.com/blog/20261202-morimachi-nenmatsu-nenchi/)
-- 2026-12-02 [望月プラザ（もりの湯）｜保健福祉センターの大浴場](https://morimachi.enshu-lifehack.com/blog/20261202-morimachi-mochizuki-plaza/)
-- 2026-12-02 [森町のマンホールカード｜役場で受け取る配布の案内](https://morimachi.enshu-lifehack.com/blog/20261202-morimachi-manhole-card/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
