@@ -268,6 +268,9 @@ def main():
             print("  [著者欄] " + e)
         print("著者欄・JSON-LD 更新: %d ファイル" % n_author)
     print("記事 %d 件 / 品質ゲート未達 0 / 一覧: blog/index.html%s" % (len(posts), "（未書き込み:--check）" if args.check else ""))
+    if not args.check:
+        import tateuri_routes
+        tateuri_routes.apply()
     return 0
 
 
