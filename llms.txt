@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（558本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（562本）
 
 ### 新着記事
 
+- 2026-12-08 [森町の創業支援｜商工会と進める開業の準備](https://morimachi.enshu-lifehack.com/blog/20261208-morimachi-sogyo-shien/)
+- 2026-12-08 [森町の教育支援センターわかば｜登校が難しい子の居場所](https://morimachi.enshu-lifehack.com/blog/20261208-morimachi-kyoiku-shien-wakaba/)
+- 2026-12-08 [森町こども家庭センター｜妊娠から18歳までの相談](https://morimachi.enshu-lifehack.com/blog/20261208-morimachi-kodomo-katei-center/)
+- 2026-12-08 [森町体験の里アクティ森｜MTBパークへ生まれ変わる](https://morimachi.enshu-lifehack.com/blog/20261208-morimachi-actymori-renewal/)
 - 2026-12-07 [森町の刈草・剪定枝リサイクル｜大量なら搬入を](https://morimachi.enshu-lifehack.com/blog/20261207-morimachi-karigusa-recycle/)
 - 2026-12-07 [森町のHPVワクチン定期接種｜対象は小6から高1女子](https://morimachi.enshu-lifehack.com/blog/20261207-morimachi-hpv-vaccine/)
 - 2026-12-07 [森町の保育所等入所申込み｜令和9年度の受付と選考](https://morimachi.enshu-lifehack.com/blog/20261207-morimachi-hoikuen-nyusho/)
@@ -55,10 +59,6 @@
 - 2026-12-06 [森町の公示送達｜届かない書類が届いたことになる仕組み](https://morimachi.enshu-lifehack.com/blog/20261206-morimachi-koji-sotatsu/)
 - 2026-12-06 [森町のこども110ばんの家｜協力登録と子どもの避難先](https://morimachi.enshu-lifehack.com/blog/20261206-morimachi-kodomo110ban/)
 - 2026-12-06 [森町地域クラブ活動の追加募集｜12月20日締切・1月開始](https://morimachi.enshu-lifehack.com/blog/20261206-morimachi-chiiki-club-tsuika/)
-- 2026-12-05 [森町観光協会レンタサイクル｜電動アシストで巡る](https://morimachi.enshu-lifehack.com/blog/20261205-morimachi-rentacycle/)
-- 2026-12-05 [森町の介護予防教室｜集う教室と自宅の体操](https://morimachi.enshu-lifehack.com/blog/20261205-morimachi-kaigoyobo-kyoshitsu/)
-- 2026-12-05 [森町の情報公開制度｜公文書の開示請求の進め方](https://morimachi.enshu-lifehack.com/blog/20261205-morimachi-johokokai-seido/)
-- 2026-12-05 [森町の証明書コンビニ交付｜1通200円で6時半から](https://morimachi.enshu-lifehack.com/blog/20261205-morimachi-convenience-shomei/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
