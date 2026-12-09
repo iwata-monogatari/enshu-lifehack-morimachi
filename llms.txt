@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（562本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（566本）
 
 ### 新着記事
 
+- 2026-12-09 [森町の出生届｜生まれたら14日以内の手続き](https://morimachi.enshu-lifehack.com/blog/20261209-morimachi-shussho-todoke/)
+- 2026-12-09 [森町の障がい者支援｜手帳と福祉サービスの入口](https://morimachi.enshu-lifehack.com/blog/20261209-morimachi-shogai-fukushi/)
+- 2026-12-09 [森町の婚姻届｜オリジナル婚姻届と記念品](https://morimachi.enshu-lifehack.com/blog/20261209-morimachi-konin-todoke/)
+- 2026-12-09 [森町のふるさと納税返礼品｜お礼の品の選び方と寄附の流れ](https://morimachi.enshu-lifehack.com/blog/20261209-morimachi-furusato-henreihin/)
 - 2026-12-08 [森町の創業支援｜商工会と進める開業の準備](https://morimachi.enshu-lifehack.com/blog/20261208-morimachi-sogyo-shien/)
 - 2026-12-08 [森町の教育支援センターわかば｜登校が難しい子の居場所](https://morimachi.enshu-lifehack.com/blog/20261208-morimachi-kyoiku-shien-wakaba/)
 - 2026-12-08 [森町こども家庭センター｜妊娠から18歳までの相談](https://morimachi.enshu-lifehack.com/blog/20261208-morimachi-kodomo-katei-center/)
@@ -55,10 +59,6 @@
 - 2026-12-07 [森町のHPVワクチン定期接種｜対象は小6から高1女子](https://morimachi.enshu-lifehack.com/blog/20261207-morimachi-hpv-vaccine/)
 - 2026-12-07 [森町の保育所等入所申込み｜令和9年度の受付と選考](https://morimachi.enshu-lifehack.com/blog/20261207-morimachi-hoikuen-nyusho/)
 - 2026-12-07 [森町の防災メール｜ちゃっとメール終了後の登録先](https://morimachi.enshu-lifehack.com/blog/20261207-morimachi-bosai-mail/)
-- 2026-12-06 [森町の子ども・子育て支援金｜国保税に加わる新しい区分](https://morimachi.enshu-lifehack.com/blog/20261206-morimachi-kosodate-shienkin/)
-- 2026-12-06 [森町の公示送達｜届かない書類が届いたことになる仕組み](https://morimachi.enshu-lifehack.com/blog/20261206-morimachi-koji-sotatsu/)
-- 2026-12-06 [森町のこども110ばんの家｜協力登録と子どもの避難先](https://morimachi.enshu-lifehack.com/blog/20261206-morimachi-kodomo110ban/)
-- 2026-12-06 [森町地域クラブ活動の追加募集｜12月20日締切・1月開始](https://morimachi.enshu-lifehack.com/blog/20261206-morimachi-chiiki-club-tsuika/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
