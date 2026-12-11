@@ -1,10 +1,8 @@
 # -*- coding: utf-8 -*-
 """関連サイト一覧ページ /about/related-sites/ を生成する（修正指示書20）。
 
-共通フッターに音楽・お笑い等の関連サイトを大量に並べると、
-住民票や夜間診療を調べている利用者にとって不要で、生活情報サイトとしての
-主題がぼやける。フッターからは「関連サイト一覧」1リンクだけにし、
-実際の一覧はこのページへ集約する。
+森町固有の相談先を保持し、運営サイトの案内は共通の59件一覧へ集約する。
+旧部分一覧を共通一覧と二重に掲載しない。
 """
 from __future__ import annotations
 
@@ -31,23 +29,7 @@ GROUPS = [
         ("https://www.fujigaoka-service.info/", "富士ヶ丘サービス（介護）",
          "高齢者向け住宅と、介護と住まいの相談"),
     ]),
-    ("遠州ライフハック", "同じ方針で、遠州の各市町を扱っています。", [
-        ("https://enshu-lifehack.com/", "遠州ライフハック", "地域を選ぶ入口"),
-        ("https://iwata.enshu-lifehack.com/", "磐田ライフハック", ""),
-        ("https://fukuroi.enshu-lifehack.com/", "袋井ライフハック", ""),
-        ("https://kakegawa.enshu-lifehack.com/", "掛川ライフハック", ""),
-        ("https://kikugawa.enshu-lifehack.com/", "菊川ライフハック", ""),
-        ("https://omaezaki.enshu-lifehack.com/", "御前崎ライフハック", ""),
-        ("https://kosai.enshu-lifehack.com/", "湖西ライフハック", ""),
-        ("https://hamamatsu.enshu-lifehack.com/", "浜松ライフハック", ""),
-    ]),
-    ("大石ひろゆきの他のサイト", "森町の手続きとは直接関係のない、個人の制作物です。", [
-        ("https://oishi-hiroyuki.org/", "大石ひろゆき公式サイト", ""),
-        ("https://morimachialb.atawi.link/", "森町懐かし写真館", "古写真と空中写真でたどる森町"),
-        ("https://iwata-monogatari.net/", "磐田物語", "磐田の歴史・地域史"),
-        ("https://atawimusic.link/", "ATAWI MUSIC", "音楽"),
-        ("https://atawicomedy.link/", "ATAWI COMEDY", "お笑い"),
-    ]),
+
 ]
 
 
@@ -67,7 +49,7 @@ def main() -> None:
                         f'<ul class="related-list">{items}</ul>')
 
     desc = ("静岡県周智郡森町の森町ライフハックと、同じ運営者による関連サイトの一覧です。"
-            "森町の相談窓口、遠州ライフハックの各市町版、個人制作のサイトに分けて掲載しています。")
+            "森町の相談窓口と、全運営サイトの共通一覧をご案内します。")
     title = f"関連サイト一覧 | 静岡県{SITE_NAME}"
     breadcrumb = {
         "@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -106,7 +88,7 @@ def main() -> None:
 <section class="hero">
 <h1>関連サイト一覧</h1>
 <p class="lead">森町ライフハックと同じ運営者がつくっているサイトです。
-森町の手続きと直接関係のないものも含むため、各ページのフッターには並べず、このページにまとめています。</p>
+全サイトは、ページ下部の<a href="#atawi-network-directory">「運営サイト・ツール一覧」</a>にまとめています。</p>
 </section>
 {"".join(sections)}
 <p class="verified">最終確認日：2026-08-05 ／ 運営：富士ヶ丘サービス株式会社（代表 大石浩之）</p>
