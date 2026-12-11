@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（570本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（574本）
 
 ### 新着記事
 
+- 2026-12-11 [森町の農地の相続｜農業委員会への届出](https://morimachi.enshu-lifehack.com/blog/20261211-morimachi-nochi-sozoku/)
+- 2026-12-11 [森町の戸籍謄本・抄本｜請求の窓口と持ち物](https://morimachi.enshu-lifehack.com/blog/20261211-morimachi-koseki-tohon/)
+- 2026-12-11 [森町の介護保険の住宅改修と福祉用具｜事前申請の流れ](https://morimachi.enshu-lifehack.com/blog/20261211-morimachi-kaigo-kaishu/)
+- 2026-12-11 [森町の出前講座｜職員が町民のもとへ出向く講座](https://morimachi.enshu-lifehack.com/blog/20261211-morimachi-demae-koza/)
 - 2026-12-10 [森町の証明書の年末年始｜窓口の休みとコンビニ交付](https://morimachi.enshu-lifehack.com/blog/20261210-morimachi-shomei-nenmatsu/)
 - 2026-12-10 [森町の町税の納税計画表｜一年分の納期限と口座振替日](https://morimachi.enshu-lifehack.com/blog/20261210-morimachi-nouzei-keikakuhyo/)
 - 2026-12-10 [森町の広報もりまち｜バックナンバーはPDFで読める](https://morimachi.enshu-lifehack.com/blog/20261210-morimachi-kouhou-morimachi/)
@@ -55,10 +59,6 @@
 - 2026-12-09 [森町の障がい者支援｜手帳と福祉サービスの入口](https://morimachi.enshu-lifehack.com/blog/20261209-morimachi-shogai-fukushi/)
 - 2026-12-09 [森町の婚姻届｜オリジナル婚姻届と記念品](https://morimachi.enshu-lifehack.com/blog/20261209-morimachi-konin-todoke/)
 - 2026-12-09 [森町のふるさと納税返礼品｜お礼の品の選び方と寄附の流れ](https://morimachi.enshu-lifehack.com/blog/20261209-morimachi-furusato-henreihin/)
-- 2026-12-08 [森町の創業支援｜商工会と進める開業の準備](https://morimachi.enshu-lifehack.com/blog/20261208-morimachi-sogyo-shien/)
-- 2026-12-08 [森町の教育支援センターわかば｜登校が難しい子の居場所](https://morimachi.enshu-lifehack.com/blog/20261208-morimachi-kyoiku-shien-wakaba/)
-- 2026-12-08 [森町こども家庭センター｜妊娠から18歳までの相談](https://morimachi.enshu-lifehack.com/blog/20261208-morimachi-kodomo-katei-center/)
-- 2026-12-08 [森町体験の里アクティ森｜MTBパークへ生まれ変わる](https://morimachi.enshu-lifehack.com/blog/20261208-morimachi-actymori-renewal/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
