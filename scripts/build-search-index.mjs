@@ -61,7 +61,7 @@ function kindOf(topic) {
   const href = topic.href;
   if (href.startsWith('/for/')) return '目的別ガイド';
   if (href.startsWith('/shrine/') || href.startsWith('/temple/')) return '地域情報';
-  if (href.startsWith('/tools/') || href.startsWith('/checklist/')) return 'ツール';
+  if (href === '/kurashi-calendar/' || href.startsWith('/tools/') || href.startsWith('/checklist/')) return 'ツール';
   if (href.startsWith('/questions/')) return 'よくある質問';
   if (href.startsWith('/blog/')) return '読み物';
   if (href.startsWith('/about/') || href.startsWith('/terms/')) return 'サイト情報';
