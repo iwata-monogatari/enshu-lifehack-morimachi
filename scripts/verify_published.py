@@ -203,6 +203,21 @@ def check_release(pacer: RequestPacer) -> list[str]:
     else:
         errors.append("Homepage content, canonical or public page count differs from this checkout")
 
+    # Verify the purchase guide on its clean URL. A link to the regional homepage
+    # would pass a status check but send the buyer to the wrong municipality.
+    purchase = "/life/housing/buy-house/"
+    marker = b'href="https://shinchikubukken.atawi.link/morimachi/guide/new-homes/'
+    purchase_canonical = f'<link rel="canonical" href="{SITE}{purchase}"'.encode()
+    for attempt in range(20):
+        current = fetch(SITE + purchase + f"?release_check={time.time_ns()}&fga_internal=1", pacer, read_body=True)
+        if current.status == 200 and marker in current.body and purchase_canonical in current.body:
+            print("Mori new-home guide link and canonical verified")
+            break
+        if attempt < 19:
+            time.sleep(15)
+    else:
+        errors.append("Missing Mori purchase guide link or canonical")
+
     for path in assets:
         response = fetch(SITE + "/" + path + suffix, pacer, read_body=True)
         expected = (ROOT / path).read_bytes()
