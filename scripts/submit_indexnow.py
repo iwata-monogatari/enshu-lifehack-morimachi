@@ -25,7 +25,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 HOST = "morimachi.enshu-lifehack.com"
 SITE = f"https://{HOST}"
-KEY = "66e43655159534f53551a1a114dc1a07"
+KEY = "11a711a9a4b5463983a2ed1534e45c37"
 KEY_LOCATION = f"{SITE}/{KEY}.txt"
 ENDPOINT = "https://api.indexnow.org/indexnow"
 

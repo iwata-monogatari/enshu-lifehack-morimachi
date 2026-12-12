@@ -20,13 +20,14 @@ jobs:
         env:
           SITE_HOST: 'morimachi.enshu-lifehack.com'
           ASSET_ROOT: '.'
-          SITE_KEY: '66e43655159534f53551a1a114dc1a07'
+          SITE_KEY: '11a711a9a4b5463983a2ed1534e45c37'
           INITIAL_PATHS: '["/blog/20261104-okuni-parking-walk/"]'
         shell: python
         run: |
           import json
           import os
           import subprocess
+          import time
           import urllib.error
           import urllib.request
           import xml.etree.ElementTree as ET
@@ -45,6 +46,10 @@ jobs:
           if before and before.strip('0'):
               changed = subprocess.check_output(['git', 'diff', '--no-renames', '--name-only', '-z', before, 'HEAD']).decode().split('\0')
               changed = set(filter(None, changed))
+              if key + '.txt' in changed:
+                  # Include pages from the preceding push when its key was rejected.
+                  prior = subprocess.check_output(['git', 'diff-tree', '--root', '--no-commit-id', '--name-only', '-r', '-z', before])
+                  changed.update(filter(None, prior.decode().split('\0')))
               for loc in sitemap.findall('.//{http://www.sitemaps.org/schemas/sitemap/0.9}loc'):
                   url = (loc.text or '').strip()
                   parts = urlsplit(url)
@@ -74,15 +79,24 @@ jobs:
           # Use the exact HTTPS verification URL for this subdomain on both submission paths.
           key_url = origin + '/' + key + '.txt'
           headers = {'User-Agent': 'morimachi-lifehack-indexnow/1.0 (+' + origin + '/)'}
-          # A diagnostic GET from a runner is separate from the provider's own verification.
-          try:
-              probe = urllib.request.Request(key_url, headers=headers)
-              with urllib.request.urlopen(probe, timeout=20) as key_response:
-                  if key_response.geturl() != key_url or key_response.read(256).decode('utf-8-sig').strip() != key:
-                      raise RuntimeError('The published file does not match the configured key.')
-                  print('Production key verified on', host, flush=True)
-          except (urllib.error.URLError, TimeoutError) as error:
-              print('::warning::Runner could not read the public key. IndexNow will verify the URL independently.', str(error), flush=True)
+          # Workers Builds publishes on the same push. Verify the live proof before submission.
+          probe = urllib.request.Request(key_url, headers=headers)
+          for attempt in range(10):
+              try:
+                  with urllib.request.urlopen(probe, timeout=15) as key_response:
+                      if key_response.geturl() != key_url or key_response.read(256).decode('utf-8-sig').strip() != key:
+                          raise RuntimeError('The published file does not match the configured key.')
+                      print('Production key verified on', host, flush=True)
+                      break
+              except urllib.error.HTTPError as error:
+                  if error.code not in (404, 429, 500, 502, 503, 504) or attempt == 9:
+                      raise
+                  print('Waiting for published key:', error.code, flush=True)
+                  time.sleep(12)
+              except (urllib.error.URLError, TimeoutError):
+                  if attempt == 9:
+                      raise
+                  time.sleep(12)
           endpoint = 'https://api.indexnow.org/indexnow'
           def submit(request, count):
               try:
@@ -94,6 +108,8 @@ jobs:
               if status not in (200, 202):
                   raise RuntimeError('Unexpected response: ' + str(status))
               print('IndexNow HTTP', status, 'URLs:', count, flush=True)
+              if status == 202:
+                  print('IndexNow accepted the URLs. Provider verification is pending.', flush=True)
           
           ordered = sorted(urls)
           if len(ordered) == 1:
