@@ -1,12 +1,22 @@
 // サイト内検索の画面側。改修指示書 9.2「検索結果表示」/ 16.1「計測イベント」に対応。
 // 検索結果には ページ名・1行の結論・対象者・種別・最終確認日 を表示する。
 // 0件のときは「見つかりません」で終わらせず、近いページ・よく使う入口・送信ボタンを出す。
-import { searchTopics, fallbackTopics, isConfident } from '/assets/search-core.mjs';
+import { searchTopics, fallbackTopics, isConfident } from '/assets/search-core.mjs?v=20261212';
 
 let indexPromise = null;
 function loadIndex() {
   if (!indexPromise) {
-    indexPromise = fetch('/search-index.json').then((res) => res.json());
+    indexPromise = fetch('/search-index.json', { cache: 'no-cache' })
+      .then(async (response) => {
+        if (!response.ok) throw new Error('Search index unavailable');
+        const rows = await response.json();
+        if (!Array.isArray(rows) || !rows.length) throw new Error('Empty search index');
+        return rows;
+      })
+      .catch((error) => {
+        indexPromise = null;
+        throw error;
+      });
   }
   return indexPromise;
 }
@@ -44,7 +54,9 @@ function resultItem(page) {
   if (page.audience && page.audience.length) {
     meta.push(`<span class="hit-audience">対象：${escapeHtml(page.audience.join('・'))}</span>`);
   }
-  if (page.verified) {
+  if (page.date) {
+    meta.push(`<span class="hit-verified">掲載日 ${escapeHtml(page.date)}</span>`);
+  } else if (page.verified) {
     meta.push(`<span class="hit-verified">最終確認日 ${escapeHtml(page.verified)}</span>`);
   }
   return `<li><a class="search-hit" href="${escapeHtml(page.href)}" data-search-hit="result">` +
@@ -88,25 +100,52 @@ function zeroResultHtml(query, near) {
     '<p class="mini">こちらの入口から探すこともできます。</p>' +
     `<ul class="search-near">${offered}</ul>` +
     '<p class="search-request"><button type="button" class="btn" data-search-request>' +
-    'この言葉のページが必要だと伝える</button></p>' +
+    '検索で見つからなかったことを報告する</button></p>' +
     '<p class="search-request-thanks" hidden>ありがとうございました。今後のページ追加の参考にします。</p>';
 }
 
 let lastQuery = '';
+let generation = 0;
+let pendingInput;
+const input = document.getElementById('site-search-input');
+const resultsEl = document.getElementById('search-results');
+
+function showResults(html, submitted) {
+  resultsEl.innerHTML = '<div class="search-actions">' +
+    '<button type="button" data-search-clear>検索をクリア</button>' +
+    '<a href="#urgent-title">急ぎの相談先へ</a></div>' + html;
+  if (submitted) {
+    const heading = resultsEl.querySelector('h2');
+    heading.tabIndex = -1;
+    heading.focus({ preventScroll: true });
+    resultsEl.scrollIntoView({ block: 'start' });
+  }
+}
 
 async function runSearch(query, opts) {
-  const resultsEl = document.getElementById('search-results');
   if (!resultsEl) return;
-  const value = (query || '').trim();
+  clearTimeout(pendingInput);
+  const job = ++generation;
+  const value = (query || '').trim().slice(0, 100);
   if (!value) {
-    resultsEl.innerHTML = '';
+    resultsEl.replaceChildren();
+    if (opts?.submitted) input.focus();
     return;
   }
-  const items = await loadIndex();
+  if (!indexPromise) resultsEl.textContent = '検索しています…';
+  let items;
+  try {
+    items = await loadIndex();
+  } catch {
+    if (job !== generation) return;
+    showResults('<h2>検索データを読み込めませんでした</h2>' +
+      '<p>通信状態をご確認ください。下の項目からも探せます。</p>' +
+      '<button type="button" data-search-retry>もう一度検索する</button>', opts?.submitted);
+    return;
+  }
+  if (job !== generation) return;
   const scored = searchTopics(items, value);
-  // 弱い部分一致しか無いときは「候補」として出さない。
-  // 無関係なページを並べるより、0件画面から別の入口へ案内するほうが早く解決できる。
-  const matched = isConfident(scored) ? scored : [];
+  const matched = isConfident(scored) ? scored.filter((row) => row.strong > 0) : [];
 
   if (opts && opts.submitted) {
     track(matched.length ? 'site_search' : 'search_zero_result', queryShape(value));
@@ -115,34 +154,63 @@ async function runSearch(query, opts) {
 
   if (!matched.length) {
     const near = scored.length ? scored.slice(0, 4) : fallbackTopics(items, value);
-    resultsEl.innerHTML = zeroResultHtml(value, near);
+    showResults(zeroResultHtml(value, near), opts?.submitted);
     return;
   }
-  resultsEl.innerHTML =
-    `<h2>「${escapeHtml(value)}」の候補（${matched.length}件）</h2>` +
-    `<ul class="search-hits">${matched.map(resultItem).join('')}</ul>`;
+  showResults(
+    `<h2>「${escapeHtml(value)}」の候補（${matched.length}件を表示）</h2>` +
+    `<ul class="search-hits">${matched.map(resultItem).join('')}</ul>`,
+    opts?.submitted);
 }
 
-// 汎用名。他地域版と共有するため地域名を含めない（改修指示書 9.3）。
-window.siteSearch = function siteSearch(event) {
-  event.preventDefault();
-  const input = document.getElementById('site-search-input');
-  runSearch(input ? input.value : '', { submitted: true });
-  return false;
-};
-
-document.addEventListener('DOMContentLoaded', () => {
-  const input = document.getElementById('site-search-input');
-  const initial = new URLSearchParams(window.location.search).get('q') || '';
-  loadIndex();
-  if (input && initial) {
-    input.value = initial;
-    runSearch(initial, { submitted: true });
+function clearSearch() {
+  input.value = '';
+  runSearch('');
+  input.focus();
+  const url = new URL(location.href);
+  if (url.searchParams.has('q')) {
+    url.searchParams.delete('q');
+    history.replaceState(history.state, '', url);
   }
-  input?.addEventListener('input', () => runSearch(input.value));
+}
 
-  const resultsEl = document.getElementById('search-results');
-  resultsEl?.addEventListener('click', (event) => {
+// 終了後は日付付きの記録を「情報の確認状況」にだけ残す。
+for (const notice of document.querySelectorAll('[data-until]')) {
+  if (Date.now() >= Date.parse(notice.dataset.until)) notice.hidden = true;
+}
+
+if (input && resultsEl) {
+  const initial = new URLSearchParams(location.search).get('q');
+  if (initial) {
+    input.value = initial.trim().slice(0, 100);
+    runSearch(input.value, { submitted: true });
+  }
+  input.form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    runSearch(input.value, { submitted: true });
+  });
+  function scheduleSearch(event) {
+    ++generation;
+    clearTimeout(pendingInput);
+    if (event.isComposing) return;
+    if (!input.value.trim()) runSearch('');
+    else pendingInput = setTimeout(() => runSearch(input.value), 170);
+  }
+  input.addEventListener('compositionstart', () => {
+    ++generation;
+    clearTimeout(pendingInput);
+  });
+  input.addEventListener('compositionend', scheduleSearch);
+  input.addEventListener('input', scheduleSearch);
+  input.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && !event.isComposing) clearSearch();
+  });
+  resultsEl.addEventListener('click', (event) => {
+    if (event.target.closest('[data-search-clear]')) return clearSearch();
+    if (event.target.closest('[data-search-retry]')) {
+      runSearch(input.value, { submitted: true });
+      return;
+    }
     const hit = event.target.closest('[data-search-hit]');
     if (hit) {
       track('search_result_click', {
@@ -159,4 +227,4 @@ document.addEventListener('DOMContentLoaded', () => {
       if (thanks) thanks.hidden = false;
     }
   });
-});
+}

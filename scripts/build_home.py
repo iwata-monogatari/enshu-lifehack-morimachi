@@ -3,8 +3,8 @@
 
 表示順は指示書 6.1 のとおり:
   1 サイト名と非公式表示  2 検索窓  3 緊急導線
-  4 6つの生活場面  5 主要カテゴリ・記事一覧  6 よく使われる手続き8件
-  7 状況別チェックリスト  8 森町独自データベース  9 最新確認情報
+  4 帰省・実家  5 6つの生活場面  6 よく使われる手続き・一覧
+  7 状況別チェックリスト  8 町外向け案内・写真・新着  9 最新確認情報
   10 運営者・編集方針  11 必要な場合のみ事業相談導線
 
 守ること:
@@ -80,7 +80,7 @@ def emergency_section() -> str:
         for e in HUBS["emergency_links"])
     return (
         '<section class="urgent" aria-labelledby="urgent-title">'
-        '<h2 id="urgent-title">急いでいるとき</h2>'
+        '<h2 id="urgent-title" tabindex="-1">急いでいるとき</h2>'
         f'<div class="urgent-grid">{cards}</div>'
         '<p class="mini">命に関わるときは119番。この欄には広告・営業のご案内を表示しません。</p>'
         "</section>")
@@ -95,7 +95,7 @@ def hub_section() -> str:
         for h in HUBS["hubs"])
     return (
         '<section class="hubs" aria-labelledby="hubs-title">'
-        '<h2 id="hubs-title">どの場面のことですか</h2>'
+        '<h2 id="hubs-title">暮らしの場面から探す</h2>'
         '<p class="lead">近い場面を選ぶと、そこから必要な手続きのページへ進めます。</p>'
         f'<div class="hub-grid">{cards}</div></section>')
 
@@ -192,9 +192,9 @@ def freshness_section(stats: dict) -> str:
         + "<p>電話番号・受付時間・金額・期限は変わることがあります。"
         "各ページの公式リンクで最終確認してください。</p>"
         '<a class="btn" href="https://www.town.morimachi.shizuoka.jp/" target="_blank" '
-        'rel="noopener" data-track-click="official_link_click">森町公式サイトの新着を見る</a>'
+        'rel="noopener" data-track-click="official_link_click">森町役場の公式サイトを見る</a>'
         '<p><a href="/updates/#winter-2026">森町のクリスマス・年末年始のお知らせ（2026〜2027年） →</a></p>'
-        '<p><a href="/updates/">2026年10月8日確認：申込み・施設予約などの更新情報を見る →</a></p>'
+        '<p><a href="/updates/">申込み・施設予約などの更新記録を見る（2026年10月8日確認） →</a></p>'
         "</section>")
 
 
@@ -263,40 +263,79 @@ def build() -> str:
 <link rel="stylesheet" href="/assets/home-blog.css?v=20261026festival">
 {CSS}
 <link rel="stylesheet" href="/assets/search-tools.css?v=20260806a">
+<link rel="stylesheet" href="/assets/home-guide.css?v=20261212">
 </head>
 <body class="hub home">
 <!-- PART:header:START -->{PARTS['header']}<!-- PART:header:END -->
 <main><div class="wrap">
 
-<section class="hero">
+<section class="hero" aria-labelledby="mori-heading">
 <figure class="hero-visual">
 <picture>
-<source srcset="/assets/img/hero-morimachi.svg" type="image/svg+xml">
+<source type="image/webp" sizes="(max-width: 720px) 100vw, 440px"
+ srcset="/shrine/shrines/s4410001/oguni-shrine-pond-bridge-480.webp 480w, /shrine/shrines/s4410001/oguni-shrine-pond-bridge-800.webp 800w, /shrine/shrines/s4410001/oguni-shrine-pond-bridge-1200.webp 1200w">
 <img src="/assets/img/hero-morimachi.svg" width="1600" height="460" fetchpriority="high" decoding="async"
- alt="静岡県周智郡森町の小國神社、事待池にかかる朱色の橋と鎮守の森の写真">
+ alt="遠州森町・小國神社の事待池にかかる朱色の橋と鎮守の森">
 </picture>
-<figcaption>静岡県周智郡森町（遠州森町）・小國神社の事待池／写真</figcaption>
+<figcaption>小國神社・事待池</figcaption>
 </figure>
-<p class="eyebrow">森町の暮らしと手続きが、すぐわかる</p>
-<h1>静岡県森町の手続き・相談先を、困りごとから探せます</h1>
-<p class="lead">住民票、税金、ごみ、子育て、介護、空き家、おくやみ、防災。
-森町ライフハックは、<b>静岡県周智郡森町（遠州森町）</b>の暮らしと手続きを整理する案内サイトです。
-<b>森町公式サイトではありません</b>。公式情報を整理し、最後は必ず公式ページへご案内します。</p>
-{(ROOT / "parts" / "photo-finder.html").read_text(encoding="utf-8")}
-<aside class="home-festival" aria-label="森町の紅葉特集">
-<a class="home-festival-link" href="/discover/morimachi-autumn-leaves-townwide-guide/" data-track-click="home_morimachi_autumn_feature">
-<span class="home-festival-copy"><span class="home-festival-kicker"><span aria-hidden="true">🍁</span> 森町の秋特集</span>
-<strong>森町の紅葉<br>2026</strong>
-<span class="home-festival-desc"><b>11月下旬が見頃の目安</b><br>小國神社と大洞院、町全体の色づきを比べて選ぶ。</span>
-<span class="home-festival-button">紅葉特集を見る <span aria-hidden="true">→</span></span>
-<small>色づきは年によって変わります。撮影日と公式の最新案内をご確認ください<br>写真：nubobo（CC BY 2.0）</small></span>
-<img src="/discover/morimachi-autumn-leaves-townwide-guide/cover.svg" width="1200" height="630" fetchpriority="high" decoding="async" alt="紅葉に囲まれた小國神社の宮川と朱色の橋（写真）">
-</a></aside>
+<div class="hero-task">
+<p class="eyebrow">静岡県周智郡森町<span>民間の暮らしガイド</span></p>
+<h1 id="mori-heading">森町の手続き・相談先を探す</h1>
+<p class="lead">手続きの順番と公式の確認先をご案内します。<b>森町公式サイトではありません。</b></p>
+<div class="site-search">
+<form class="search-row" role="search" action="/" method="get" aria-label="森町ライフハック内を検索">
+<label class="sr-label" for="site-search-input" id="search-title">手続きや困りごとを入力</label>
+<input id="site-search-input" name="q" type="search" list="search-examples" autocomplete="off" maxlength="100"
+ placeholder="例：ごみの日、親の介護" enterkeyhint="search" aria-controls="search-results">
+<button type="submit">探す</button>
+</form>
+<datalist id="search-examples"><option value="住民票"><option value="親が認知症"><option value="税金が払えない"><option value="空き家を相続した"><option value="ごみの日"><option value="夜に熱が出た"><option value="家族が亡くなった"></datalist>
+<noscript><p>検索にはJavaScriptが必要です。下の項目からも探せます。</p></noscript>
+</div>
+</div>
+</section>
+<div class="search-results" id="search-results" aria-live="polite"></div>
+<nav class="home-links" aria-label="よく使う暮らしの案内">
+<a href="/life/start-living/how-to-garbage/">ごみの収集日</a>
+<a href="/life/start-living/certificates/">住民票・戸籍</a>
+<a href="/for/family/" data-track-click="outside_family_click">親の介護・実家</a>
+<a class="to-urgent" href="#urgent-title">急ぎの相談先</a>
+</nav>
+{emergency_section()}
+<aside class="home-winter" data-until="2027-01-05T00:00:00+09:00">
+<a href="/updates/#winter-2026" data-track-click="home_winter_2026"><span>2026年末〜2027年始</span><strong>ごみの持ち込み・施設の休館・初詣</strong><span aria-hidden="true">→</span></a>
+</aside>
+
+<section class="family-guide" aria-labelledby="family-title">
+<h2 id="family-title">森町に実家がある方へ</h2>
+<div class="family-steps">
+<a href="/for/family/" data-track-click="outside_family_click"><strong>帰省前に家族で確認すること</strong><span>親の相談先、家の鍵、書類を整理する</span></a>
+<a href="/life/housing/close-parents-house/" data-track-click="mori_jikka_hub_click"><strong>実家を残すか、手放すか</strong><span>名義・維持費・家族の希望を確かめる</span></a>
+</div>
+<p><span>運営会社の民間サービス</span><a href="/fudosan/sell/" data-track-click="home_mori_sell_click">富士ヶ丘サービスに実家・土地の売却を相談する <span aria-hidden="true">→</span></a></p>
+</section>
+
+{hub_section()}
+{frequent_section()}
+<details class="guide-list"><summary>よく調べられること<span>保育園・学区・水道料金など</span></summary>
+{search_priority_section()}
+</details>
+<details class="guide-list"><summary>テーマ別の記事一覧<span>相続・空き家・土地・農業など</span></summary>
+{category_indexes_section()}
+</details>
+<details class="guide-list"><summary>手続きのチェックリスト<span>転入・結婚・出産・転職</span></summary>
+{checklist_section()}
+</details>
+<details class="guide-list"><summary>森町の施設・地域資料<span>写真館・神社・寺院・便利ツール</span></summary>
+{database_section()}
+</details>
 {home_section()}
+{(ROOT / "parts" / "photo-finder.html").read_text(encoding="utf-8")}
 <div class="home-shortcuts" aria-label="読み物とよくある質問">
 <a class="home-blog-shortcut" href="/blog/20261001-morimachi-jirogaki-chokubaijo/" data-track-click="home_jirogaki">
 <span class="home-blog-shortcut-icon" aria-hidden="true">🏮</span>
-<span><strong>森町の次郎柿、どこで買う？</strong><small>直売所3件の販売時期・場所・電話、予約と地方発送の案内</small></span>
+<span><strong>次郎柿の直売所と販売時期</strong><small>秋の直売所3件と、予約・地方発送の確認先</small></span>
 <span class="home-blog-shortcut-arrow" aria-hidden="true">→</span>
 </a>
 <a class="home-blog-shortcut" href="/discover/">
@@ -315,13 +354,11 @@ def build() -> str:
 <span class="home-blog-shortcut-arrow" aria-hidden="true">→</span>
 </a>
 </div>
-</section>
 
 <section class="outside-entry" id="weekend-events" data-weekend-events="morimachi" aria-labelledby="weekend-events-title">
 <h2 id="weekend-events-title">今週末のイベント</h2>
-<p data-weekend-status aria-live="polite">公式情報を確認しています。</p>
+<p data-weekend-status aria-live="polite">最新の開催情報は下のイベント一覧からご確認ください。</p>
 <ul data-weekend-list></ul>
-<noscript><p>催しの一覧は「遠州の週末イベント」でご覧いただけます。</p></noscript>
 <p><a href="https://enshu-lifehack.com/weekend-events/#morimachi">遠州の週末イベント</a> ／ <a href="/events/annual-calendar/">森町の年間イベントカレンダー</a></p>
 </section>
 <script defer src="https://enshu-lifehack.com/weekend-events.js"></script>
@@ -330,30 +367,11 @@ def build() -> str:
 <ul>{latest_links}</ul>
 </section>
 
-<section class="site-search" aria-labelledby="search-title">
-<label id="search-title" for="site-search-input">調べたい言葉を入力してください</label>
-<form class="search-row" role="search" action="/" method="get" onsubmit="return siteSearch(event)">
-<input id="site-search-input" name="q" type="search" list="search-examples" autocomplete="off"
- placeholder="例：住民票、親が認知症、税金が払えない、空き家を相続した">
-<button type="submit">探す</button>
-</form>
-<datalist id="search-examples"><option value="住民票"><option value="親が認知症"><option value="税金が払えない"><option value="空き家を相続した"><option value="ごみの日"><option value="夜に熱が出た"><option value="家族が亡くなった"></datalist>
-<p class="mini">制度の正式名称でなくても、困っている状況の言葉で探せます。</p>
-<div class="search-results" id="search-results" aria-live="polite"></div>
-</section>
-
-{emergency_section()}
-{hub_section()}
-{category_indexes_section()}
-{frequent_section()}
-{search_priority_section()}
-{checklist_section()}
-{database_section()}
 {freshness_section(st)}
 {publisher_section()}
 {consult_section()}
 </div></main>
-<script type="module" src="/assets/search-app.js"></script>
+<script type="module" src="/assets/search-app.js?v=20261212"></script>
 <!-- PART:footer:START -->{PARTS['footer']}<!-- PART:footer:END -->
 </body></html>
 """

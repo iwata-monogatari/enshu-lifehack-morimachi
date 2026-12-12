@@ -62,13 +62,18 @@ jobs:
           if not urls:
               print('No updated sitemap pages in this push.')
               raise SystemExit(0)
-          # The provider checks the production key from its own network.
           # Use its documented single-URL GET for small updates and batch larger pushes.
           from urllib.parse import urlencode
           
           key_path = root / (key + '.txt')
           if key_path.read_text(encoding='utf-8-sig').strip() != key:
               raise RuntimeError('The configured host key does not match the deployed source.')
+          # Use the exact HTTPS verification URL for this subdomain on both submission paths.
+          key_url = origin + '/' + key + '.txt'
+          with urllib.request.urlopen(key_url, timeout=25) as key_response:
+              if key_response.geturl() != key_url or key_response.read(256).decode('utf-8-sig').strip() != key:
+                  raise RuntimeError('The production host does not serve the configured IndexNow file.')
+          print('Production key verified on', host, flush=True)
           endpoint = 'https://api.indexnow.org/indexnow'
           def submit(request, count):
               try:
@@ -84,10 +89,10 @@ jobs:
           ordered = sorted(urls)
           if len(ordered) <= 5:
               for url in ordered:
-                  submit(endpoint + '?' + urlencode({'url': url, 'key': key}), 1)
+                  submit(endpoint + '?' + urlencode({'url': url, 'key': key, 'keyLocation': key_url}), 1)
                   print(url, flush=True)
           else:
               for offset in range(0, len(ordered), 10000):
                   batch = ordered[offset:offset + 10000]
-                  body = json.dumps({'host': host, 'key': key, 'urlList': batch}).encode()
+                  body = json.dumps({'host': host, 'key': key, 'keyLocation': key_url, 'urlList': batch}).encode()
                   submit(urllib.request.Request(endpoint, data=body, headers={'Content-Type': 'application/json; charset=utf-8'}), len(batch))

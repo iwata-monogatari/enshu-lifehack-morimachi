@@ -30,5 +30,16 @@
   { "query": "学童", "expectedHrefIncludesAny": ["/life/education/after-school-club/"], "note": "日常語での検索" },
   { "query": "地域包括支援センター", "expectedHrefIncludesAny": ["/life/parents-care/community-support-center/"], "note": "担当課名での検索（指示書9.1 department）" },
   { "query": "税務課", "expectedHrefIncludesAny": ["/life/work-life/tax/", "/life/work-life/resident-tax/", "/life/work-life/city-tax-payment/", "/life/troubles-consult/cannot-pay-tax/", "/life/housing/property-tax/", "/life/work-life/tax-certificates/"], "note": "担当課名での検索" },
-  { "query": "相続登記", "expectedHrefIncludesAny": ["/inheritance/property-checklist/", "/life/end-of-life/inheritance/", "/life/end-of-life/inherited-house/"], "note": "未承認の第4期記事ではなく、確認済みの相続親ページを上位表示する" }
+  { "query": "相続登記", "expectedHrefIncludesAny": ["/inheritance/property-checklist/", "/life/end-of-life/inheritance/", "/life/end-of-life/inherited-house/"], "note": "未承認の第4期記事ではなく、確認済みの相続親ページを上位表示する" },
+  { "query": "ゴミ出し", "expectedHrefIncludesAny": ["/life/start-living/how-to-garbage/"], "first": true },
+  { "query": "ｺﾞﾐ　収集日", "expectedHrefIncludesAny": ["/life/start-living/how-to-garbage/"], "first": true },
+  { "query": "森町 住民票", "expectedHrefIncludesAny": ["/life/start-living/certificates/"], "first": true },
+  { "query": "静岡県周智郡森町の住民票", "expectedHrefIncludesAny": ["/life/start-living/certificates/"], "first": true },
+  { "query": "休日当番医", "expectedHrefIncludesAny": ["/life/health-medical/night-holiday-medical/"], "first": true },
+  { "query": "年末年始 ごみ", "expectedHrefIncludesAny": ["/updates/"], "first": true },
+  { "query": "実家じまい", "expectedHrefIncludesAny": ["/life/housing/close-parents-house/"], "first": true },
+  { "query": "空家バンク", "expectedHrefIncludesAny": ["/life/housing/vacant-house/"], "first": true },
+  { "query": "実家の売却相談", "expectedHrefIncludesAny": ["/fudosan/sell/"], "first": true },
+  { "query": "親の家が心配", "expectedHrefIncludesAny": ["/for/family/"], "first": true },
+  { "query": "子育て相談", "expectedHrefIncludesAny": ["/life/family-grow/parenting-support/"], "first": true }
 ]

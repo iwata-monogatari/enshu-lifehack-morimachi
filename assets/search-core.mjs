@@ -15,9 +15,20 @@ const WEIGHTS = {
 };
 const SHORT_QUERY_MAX = 4;
 
+// 地名は複数の分野の見出しに含まれる。検索語の先頭にある場合だけ取り除く。
+function localQuery(value) {
+  const q = normalizeQuery(value);
+  return q.replace(/^(?:静岡県)?(?:周智郡|遠州)?森町(?!立|病院)(?:の)?(?=.{2})/u, '');
+}
+
 export function normalizeQuery(text) {
   return (text || '')
+    .normalize('NFKC')
     .toLowerCase()
+    .replace(/ゴミ/g, 'ごみ')
+    .replace(/空き?家|空き?屋/g, '空き家')
+    .replace(/引越し?/g, '引っ越し')
+    .replace(/♯/g, '#')
     .replace(/\s+/g, '')
     .replace(/[・、，,／/。．!！?？]/g, '');
 }
@@ -69,8 +80,7 @@ function bestOf(list, compact, weight, allowNgram) {
  * @param {string} rawQuery
  * @param {boolean} allowNgram false にすると部分一致を一切使わない（確信度の判定用）
  */
-function scoreWith(item, rawQuery, allowNgram) {
-  const compact = normalizeQuery(rawQuery);
+function scoreWith(item, compact, allowNgram) {
   if (!compact) return 0;
   const isShort = compact.length <= SHORT_QUERY_MAX;
   const ng = (flag) => allowNgram && flag;
@@ -92,7 +102,7 @@ function scoreWith(item, rawQuery, allowNgram) {
 }
 
 export function scoreItem(item, rawQuery) {
-  return scoreWith(item, rawQuery, true);
+  return scoreWith(item, localQuery(rawQuery), true);
 }
 
 /**
@@ -101,7 +111,7 @@ export function scoreItem(item, rawQuery) {
  * 「パスポート」が「スポーツ施設」に部分一致してしまうような偶然を、結果から締め出すために使う。
  */
 export function strongScore(item, rawQuery) {
-  return scoreWith(item, rawQuery, false);
+  return scoreWith(item, localQuery(rawQuery), false);
 }
 
 export function isConfident(results) {
@@ -116,12 +126,15 @@ export function isConfident(results) {
 export function searchTopics(items, rawQuery, opts = {}) {
   const limit = opts.limit ?? 8;
   const threshold = opts.threshold ?? 1.0;
+  const query = localQuery(rawQuery);
+  if (!query) return [];
   return items
-    .map((item) => ({ item, score: scoreItem(item, rawQuery) }))
+    .map((item) => ({ item, score: scoreWith(item, query, true) }))
     .filter((r) => r.score >= threshold)
-    .sort((a, b) => b.score - a.score)
-    .slice(0, limit)
-    .map((r) => ({ ...r.item, score: r.score, strong: strongScore(r.item, rawQuery) }));
+    .map((r) => ({ ...r.item, score: r.score, strong: scoreWith(r.item, query, false) }))
+    // 弱い部分一致だけの候補が、実際の一致を押し出さないようにする。
+    .sort((a, b) => Number(b.strong > 0) - Number(a.strong > 0) || b.score - a.score)
+    .slice(0, limit);
 }
 
 /**
@@ -130,7 +143,7 @@ export function searchTopics(items, rawQuery, opts = {}) {
  */
 export function fallbackTopics(items, rawQuery, opts = {}) {
   const limit = opts.limit ?? 4;
-  const compact = normalizeQuery(rawQuery);
+  const compact = localQuery(rawQuery);
   if (!compact) return [];
   return items
     .map((item) => {

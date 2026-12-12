@@ -10,6 +10,8 @@ from threading import Lock
 from urllib.error import HTTPError, URLError
 from urllib.parse import urljoin, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
+import hashlib
+import re
 import sys
 import time
 import xml.etree.ElementTree as ET
@@ -161,10 +163,69 @@ def check_pages(urls: list[str], pacer: RequestPacer) -> list[str]:
     return problems
 
 
+def home_sections(html: bytes) -> bytes:
+    """Compare authored page content independently of the Worker directory and analytics."""
+    page = html.replace(b"\r\n", b"\n")
+    start = page.index(b'<section class="hero"')
+    end = page.index(b'<section class="hubs"', start)
+    return page[start:end]
+
+
+def check_release(pacer: RequestPacer) -> list[str]:
+    """Wait for the production build on push, then compare the home, assets and URL set."""
+    local = (ROOT / "index.html").read_bytes()
+    canonical = f'<link rel="canonical" href="{SITE}/">'.encode()
+    sections = home_sections(local)
+    urls = sitemap_urls((ROOT / "sitemap.xml").read_bytes())
+    assets = [
+        "assets/home-guide.css", "assets/search-app.js", "assets/search-core.mjs",
+        "search-index.json", "shrine/shrines/s4410001/oguni-shrine-pond-bridge-480.webp",
+        "shrine/shrines/s4410001/oguni-shrine-pond-bridge-800.webp",
+        "shrine/shrines/s4410001/oguni-shrine-pond-bridge-1200.webp",
+    ]
+    errors = []
+    for attempt in range(20):
+        suffix = f"?release_check={time.time_ns()}&fga_internal=1"
+        response = fetch(SITE + "/" + suffix, pacer, read_body=True)
+        try:
+            same = (response.status == 200 and canonical in response.body
+                    and home_sections(response.body) == sections
+                    and f"サイト全体の公開ページは {len(urls)} 件".encode() in response.body)
+        except ValueError:
+            same = False
+        if same:
+            print("Production homepage, canonical and page count match:",
+                  len(urls), "section sha256:", hashlib.sha256(sections).hexdigest())
+            break
+        print(f"Waiting for current homepage ({attempt+1}/20, HTTP {response.status})")
+        if attempt < 19:
+            time.sleep(15)
+    else:
+        errors.append("Homepage content, canonical or public page count differs from this checkout")
+
+    for path in assets:
+        response = fetch(SITE + "/" + path + suffix, pacer, read_body=True)
+        expected = (ROOT / path).read_bytes()
+        if response.status != 200 or response.body != expected:
+            errors.append(f"{path} differs from this checkout (HTTP {response.status})")
+        else:
+            print("Asset OK:", path, "sha256:", hashlib.sha256(expected).hexdigest())
+    # Check the public IndexNow file independently of the search engine submission.
+    for path in ROOT.glob("*.txt"):
+        if re.fullmatch(r"[a-f0-9]{32}", path.stem):
+            key_file = fetch(SITE + "/" + path.name, pacer, read_body=True)
+            valid = key_file.status == 200 and key_file.body.strip() == path.stem.encode()
+            print(f"Published IndexNow key: HTTP {key_file.status}, match={valid}")
+            if not valid:
+                errors.append("Published IndexNow key file does not match the site")
+    return errors
+
+
 def main() -> int:
     pacer = RequestPacer()
     print(f"Checking production: {SITE}")
-    sitemap = fetch(SITE + "/sitemap.xml", pacer, read_body=True)
+    release_problems = check_release(pacer)
+    sitemap = fetch(SITE + f"/sitemap.xml?release_check={time.time_ns()}", pacer, read_body=True)
     if sitemap.status != 200:
         print(f"Could not read production sitemap: {sitemap.status or sitemap.error}")
         return 2
@@ -175,6 +236,8 @@ def main() -> int:
         return 2
 
     print(f"Production sitemap URLs: {len(urls)}")
+    if set(urls) != set(sitemap_urls((ROOT / "sitemap.xml").read_bytes())):
+        release_problems.append("Published sitemap URL set differs from this checkout")
     page_problems = check_pages(urls, pacer)
     redirect_problems = []
     redirects = permanent_redirects()
@@ -191,10 +254,10 @@ def main() -> int:
     print(f"Permanent redirects (HTTP 301): {len(redirects) - len(redirect_problems)}/{len(redirects)}")
     print(f"Custom 404: {'OK' if custom_404 else f'failed ({not_found.status or not_found.error})'}")
     print(f"Retries: {pacer.retry_count} ({pacer.rate_limit_count} rate-limited)")
-    for problem in sorted(page_problems + redirect_problems):
+    for problem in sorted(release_problems + page_problems + redirect_problems):
         print(f"FAIL: {problem}")
 
-    return int(bool(page_problems or redirect_problems or not custom_404))
+    return int(bool(release_problems or page_problems or redirect_problems or not custom_404))
 
 
 if __name__ == "__main__":
