@@ -56,13 +56,16 @@ jobs:
                       choices.extend([root / path, root / (path + '.html')])
                   if any(p.as_posix() in changed for p in choices):
                       urls.add(url)
+              if '.github/workflows/indexnow-updates.yml' in changed:
+                  # Resubmit the homepage when fixing an interrupted notification.
+                  urls.add(origin + '/')
               installed = subprocess.check_output(['git', 'diff', '--diff-filter=A', '--name-only', before, 'HEAD', '--', '.github/workflows/indexnow-updates.yml']).strip()
               if installed or (before == '933083ca6166f1138bdec96a1d1ec40cabee448e' and '.github/workflows/indexnow-updates.yml' in changed):
                   urls.update(origin + p for p in json.loads(os.environ['INITIAL_PATHS']))
           if not urls:
               print('No updated sitemap pages in this push.')
               raise SystemExit(0)
-          # Use its documented single-URL GET for small updates and batch larger pushes.
+          # Use a single request for the URLs from each update.
           from urllib.parse import urlencode
           
           key_path = root / (key + '.txt')
@@ -70,10 +73,16 @@ jobs:
               raise RuntimeError('The configured host key does not match the deployed source.')
           # Use the exact HTTPS verification URL for this subdomain on both submission paths.
           key_url = origin + '/' + key + '.txt'
-          with urllib.request.urlopen(key_url, timeout=25) as key_response:
-              if key_response.geturl() != key_url or key_response.read(256).decode('utf-8-sig').strip() != key:
-                  raise RuntimeError('The production host does not serve the configured IndexNow file.')
-          print('Production key verified on', host, flush=True)
+          headers = {'User-Agent': 'morimachi-lifehack-indexnow/1.0 (+' + origin + '/)'}
+          # A diagnostic GET from a runner is separate from the provider's own verification.
+          try:
+              probe = urllib.request.Request(key_url, headers=headers)
+              with urllib.request.urlopen(probe, timeout=20) as key_response:
+                  if key_response.geturl() != key_url or key_response.read(256).decode('utf-8-sig').strip() != key:
+                      raise RuntimeError('The published file does not match the configured key.')
+                  print('Production key verified on', host, flush=True)
+          except (urllib.error.URLError, TimeoutError) as error:
+              print('::warning::Runner could not read the public key. IndexNow will verify the URL independently.', str(error), flush=True)
           endpoint = 'https://api.indexnow.org/indexnow'
           def submit(request, count):
               try:
@@ -87,12 +96,12 @@ jobs:
               print('IndexNow HTTP', status, 'URLs:', count, flush=True)
           
           ordered = sorted(urls)
-          if len(ordered) <= 5:
-              for url in ordered:
-                  submit(endpoint + '?' + urlencode({'url': url, 'key': key, 'keyLocation': key_url}), 1)
-                  print(url, flush=True)
+          if len(ordered) == 1:
+              params = urlencode({'url': ordered[0], 'key': key, 'keyLocation': key_url})
+              submit(urllib.request.Request(endpoint + '?' + params, headers=headers), 1)
+              print(ordered[0], flush=True)
           else:
               for offset in range(0, len(ordered), 10000):
                   batch = ordered[offset:offset + 10000]
                   body = json.dumps({'host': host, 'key': key, 'keyLocation': key_url, 'urlList': batch}).encode()
-                  submit(urllib.request.Request(endpoint, data=body, headers={'Content-Type': 'application/json; charset=utf-8'}), len(batch))
+                  submit(urllib.request.Request(endpoint, data=body, headers={**headers, 'Content-Type': 'application/json; charset=utf-8'}), len(batch))

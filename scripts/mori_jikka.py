@@ -18,7 +18,7 @@ def disclosure():
     return '<p class="mj-note">富士ヶ丘サービス株式会社の民間サービスです。森町役場の窓口ではありません。申込みだけで売却依頼・媒介契約にはなりません。</p>'
 
 def sale_entry():
-    return f'''<section class="mj-panel" aria-labelledby="mj-sale-title"><p class="mj-eyebrow">森町の家・土地を売りたい方へ</p><h2 id="mj-sale-title">売却相談・現地確認の希望を、そのまま担当者へ。</h2><p>家財あり・相続登記前・遠方在住でも相談できます。まず町名と連絡先で受け付け、現地確認の方法や日程は初回連絡で相談します。</p><div class="mj-actions">{link('sell_top', '森町の実家・土地の売却を相談する', 'sale')}<a class="mj-button mj-secondary" href="tel:0538313308" data-track-click="mori_jikka_phone_click">電話で相談する</a></div><p class="mj-note">受付9〜18時（水曜・日曜は予約制）／仲介専門・自社買取なし</p>{disclosure()}</section>'''
+    return f'''<section class="mj-panel" aria-labelledby="mj-sale-title"><p class="mj-eyebrow">森町の家・土地を売りたい方へ</p><h2 id="mj-sale-title">売却相談・現地確認の希望を、そのまま担当者へ。</h2><p>家財が残っている場合や相続登記の前でも、遠方から相談できます。現地確認の日程は初回のご連絡で伺います。</p><p><strong>フォームに必要なもの</strong>　物件の市町村・町名・番地（または地番）と連絡先です。地番が分からなくても、ふだん使っている住所の番地で申し込めます。</p><div class="mj-actions">{link('sell_top', '森町の実家・土地の売却を相談する', 'sale')}<a class="mj-button mj-secondary" href="tel:0538313308" data-track-click="mori_jikka_phone_click">電話で相談する</a></div><p class="mj-note">受付9〜18時（水曜・日曜は予約制）／仲介専門・自社買取なし</p>{disclosure()}</section>'''
 
 def render(item):
     title = '森町の実家じまい｜遠方の家族の片付け・相続・売却相談'
