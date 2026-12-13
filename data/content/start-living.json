@@ -427,7 +427,7 @@
  {
   "href": "/life/start-living/public-transit/",
   "lead": "森町の公共交通は、町営バス（大河内線・吉川線）と天竜浜名湖鉄道、秋葉バスサービス、タクシーを組み合わせて使います。行き先に応じて使い分けましょう。",
-  "note": "町営バスはどちらの路線も予約が必要な便があります。利用前に時刻表で確認しておくと安心です。",
+  "note": "三倉方面の大河内線は土日祝日が運休。森町病院・遠州森駅前と落合方面を結ぶ吉川線には土日祝日のダイヤがあります。どちらも、乗る停留所の時刻に●印がある便は事前予約が必要です。町営バスの運行・予約を2026年12月13日に町の資料で確認。",
   "real_cards": [
     {"icon": "🚌", "title": "町営バスは2路線", "body": "森町営バスは「大河内線」「吉川線」の2路線です。どなたでも利用でき、距離に応じた段階的な運賃が設定されています。便によっては事前予約が必要です。"},
     {"icon": "🚃", "title": "鉄道は天竜浜名湖鉄道", "body": "鉄道を利用する場合は天竜浜名湖鉄道が案内されています。路線・駅情報や運賃・時刻表は鉄道会社のサイトで確認できます。"},
@@ -445,6 +445,8 @@
     "today": ["行き先・時間帯に合う交通手段を確認する"], "this_week": ["町営バスなら時刻表と予約要否を確認する"], "outside": ["定期的に利用するなら乗車券の情報もあわせて確認する"]
   },
   "action_grid": [
+    {"label": "停留所別の時刻表で●印を確認（森町公式PDF）", "href": "https://www.town.morimachi.shizuoka.jp/material/files/group/29/20250401_daiyakaisei.pdf"},
+    {"label": "路線ごとの予約先と締切を確認（森町公式PDF）", "href": "https://www.town.morimachi.shizuoka.jp/material/files/group/4/yoyakutejun.pdf"},
     {"label": "町営バスのご案内を見る", "href": "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/seisakukikakuka/seisakukikakugakari/4/418.html"},
     {"label": "鉄道・バス・タクシーのリンク集を見る", "href": "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/seisakukikakuka/seisakukikakugakari/4/420.html"},
     {"label": "政策企画課に電話する", "href": "tel:0538-85-6305"}
