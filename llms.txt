@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（582本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（586本）
 
 ### 新着記事
 
+- 2026-12-14 [森町の償却資産申告｜1月31日と150万円](https://morimachi.enshu-lifehack.com/blog/20261214-morimachi-shoukyaku-shisan-shinkoku/)
+- 2026-12-14 [森町の立地適正化計画｜区域外は30日前届出](https://morimachi.enshu-lifehack.com/blog/20261214-morimachi-ricchi-tekiseika-todokede/)
+- 2026-12-14 [森町の公共施設127施設｜更新費用206億円](https://morimachi.enshu-lifehack.com/blog/20261214-morimachi-koukyou-shisetsu-keikaku/)
+- 2026-12-14 [森町の企業版ふるさと納税｜実績と9割軽減](https://morimachi.enshu-lifehack.com/blog/20261214-morimachi-kigyoban-furusato/)
 - 2026-12-13 [森町の令和8年度当初予算｜104億円の内訳](https://morimachi.enshu-lifehack.com/blog/20261213-morimachi-tousho-yosan-r8/)
 - 2026-12-13 [森町で収集できないごみ｜行き先の整理](https://morimachi.enshu-lifehack.com/blog/20261213-morimachi-shushu-dekinai-gomi/)
 - 2026-12-13 [森町の資源集団回収｜1kg4円の報償金](https://morimachi.enshu-lifehack.com/blog/20261213-morimachi-shigen-shudan-kaishu/)
@@ -55,10 +59,6 @@
 - 2026-12-12 [太田川桜堤の駐車場｜P1〜P3の使い分け](https://morimachi.enshu-lifehack.com/blog/20261212-morimachi-sakurazutsumi-chushajo/)
 - 2026-12-12 [森町のお悔やみ｜死亡届と火葬場の予約](https://morimachi.enshu-lifehack.com/blog/20261212-morimachi-okuyami-shiboutodoke/)
 - 2026-12-12 [森町総合体育館の団体利用｜使用料と予約](https://morimachi.enshu-lifehack.com/blog/20261212-morimachi-mori-arena-dantai/)
-- 2026-12-11 [森町の農地の相続｜農業委員会への届出](https://morimachi.enshu-lifehack.com/blog/20261211-morimachi-nochi-sozoku/)
-- 2026-12-11 [森町の戸籍謄本・抄本｜請求の窓口と持ち物](https://morimachi.enshu-lifehack.com/blog/20261211-morimachi-koseki-tohon/)
-- 2026-12-11 [森町の介護保険の住宅改修と福祉用具｜事前申請の流れ](https://morimachi.enshu-lifehack.com/blog/20261211-morimachi-kaigo-kaishu/)
-- 2026-12-11 [森町の出前講座｜職員が町民のもとへ出向く講座](https://morimachi.enshu-lifehack.com/blog/20261211-morimachi-demae-koza/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
