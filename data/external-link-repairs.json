@@ -447,8 +447,8 @@
         "https://douro.pref.shizuoka.jp/kisei/program/index.php",
         "https://douro.pref.shizuoka.jp/kisei/program/about.html"
       ],
-      "already_explained": "メンテナンス",
-      "message": "2026年11月11日確認：県の道路通行規制情報システムはメンテナンスによる一時休止の画面です。11月中旬の再開見込みと、実際の再開は別です。道路管理者やJARTICの案内も使い、情報が表示されないことを通行可能の意味には扱わないでください。",
+      "already_explained": "道路・河川リンクの確認：",
+      "message": "2026年12月16日、県の道路通行規制情報で当日の案内を確認しました。県の一覧は主に県道以上が対象です。森町が管理する町道は町、中日本高速道路が管理する道路は同社の最新案内を確認してください。規制が表示されないことを通行できるという意味には扱わないでください。",
       "url": "https://www.jartic.or.jp/",
       "label": "JARTICの交通情報の入口（対象道路・最新時刻を確認）"
     },
