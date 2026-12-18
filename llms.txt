@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（602本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（606本）
 
 ### 新着記事
 
+- 2026-12-18 [森町の新婚さん応援金｜上限30万円の対象費用](https://morimachi.enshu-lifehack.com/blog/20261218-morimachi-shinkon-ouenkin/)
+- 2026-12-18 [森町の移住者新生活応援金｜5種の上限と条件](https://morimachi.enshu-lifehack.com/blog/20261218-morimachi-ijusha-ouenkin/)
+- 2026-12-18 [森町のはり・きゅう助成廃止｜年5千円の受療券](https://morimachi.enshu-lifehack.com/blog/20261218-morimachi-harikyu-josei-haishi/)
+- 2026-12-18 [森町の防犯灯設置補助｜予算60万円と実績平均](https://morimachi.enshu-lifehack.com/blog/20261218-morimachi-bouhantou-hojo/)
 - 2026-12-17 [森町の町内会公民館整備補助｜予算459万円](https://morimachi.enshu-lifehack.com/blog/20261217-morimachi-kouminkan-seibi-hojo/)
 - 2026-12-17 [森町の飲料水供給施設補助｜1/2・上限100万円](https://morimachi.enshu-lifehack.com/blog/20261217-morimachi-inryosui-kyokyu-hojo/)
 - 2026-12-17 [森町の補装具費給付｜予算300万円と自己負担](https://morimachi.enshu-lifehack.com/blog/20261217-morimachi-hosougu-hi-kyufu/)
@@ -55,10 +59,6 @@
 - 2026-12-16 [森町の自主防災資機材補助｜2/3・上限20万円](https://morimachi.enshu-lifehack.com/blog/20261216-morimachi-jishu-bosai-shikizai/)
 - 2026-12-16 [森町の犯罪被害者見舞金｜傷害10万円・遺族30万円](https://morimachi.enshu-lifehack.com/blog/20261216-morimachi-hanzai-higaisha-mimaikin/)
 - 2026-12-16 [森町の防犯カメラ補助｜上限20万円と予算60万円](https://morimachi.enshu-lifehack.com/blog/20261216-morimachi-bouhan-camera-hojo/)
-- 2026-12-15 [森町の入札参加資格｜建設工事は2月26日必着](https://morimachi.enshu-lifehack.com/blog/20261215-morimachi-nyusatsu-sankashikaku/)
-- 2026-12-15 [森町の協働まちづくり補助金｜上限30万円](https://morimachi.enshu-lifehack.com/blog/20261215-morimachi-kyodo-machizukuri-hojo/)
-- 2026-12-15 [森町の緊急銃猟マニュアル｜町長が判断する条件](https://morimachi.enshu-lifehack.com/blog/20261215-morimachi-kinkyuu-juryo/)
-- 2026-12-15 [森町の介護保険料13段階｜基準は年76,800円](https://morimachi.enshu-lifehack.com/blog/20261215-morimachi-kaigo-hokenryo-13dankai/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
