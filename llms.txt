@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（618本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（622本）
 
 ### 新着記事
 
+- 2026-12-22 [森町の天浜線経営助成｜3,799.9万円と14.1％](https://morimachi.enshu-lifehack.com/blog/20261222-morimachi-tenhama-keiei-josei/)
+- 2026-12-22 [森町の多様な保育推進補助｜1,166.8万円](https://morimachi.enshu-lifehack.com/blog/20261222-morimachi-tayona-hoiku-hojo/)
+- 2026-12-22 [森町の民生委員と協力員｜活動費年10万円と1.2万円](https://morimachi.enshu-lifehack.com/blog/20261222-morimachi-minsei-iin-kyoryokuin/)
+- 2026-12-22 [森町のバス路線維持補助｜秋葉線1人573円](https://morimachi.enshu-lifehack.com/blog/20261222-morimachi-bus-rozen-iji-hojo/)
 - 2026-12-21 [森町の多面的機能支払交付金｜1,070.1万円](https://morimachi.enshu-lifehack.com/blog/20261221-morimachi-tamenteki-kinou/)
 - 2026-12-21 [森町の産業立地事業費補助金｜用地20％・雇用50万円](https://morimachi.enshu-lifehack.com/blog/20261221-morimachi-sangyo-ritchi-hojo/)
 - 2026-12-21 [森町のごみ集積所設置補助｜予算24.5万円](https://morimachi.enshu-lifehack.com/blog/20261221-morimachi-gomi-shusekijo-hojo/)
@@ -55,10 +59,6 @@
 - 2026-12-20 [森町の障害児支援｜予算1億400万円](https://morimachi.enshu-lifehack.com/blog/20261220-morimachi-shogaiji-shien/)
 - 2026-12-20 [森町の障害福祉サービス｜予算3.1億円](https://morimachi.enshu-lifehack.com/blog/20261220-morimachi-shogai-service-kyufu/)
 - 2026-12-20 [森町の地域材住宅補助｜上限10万円](https://morimachi.enshu-lifehack.com/blog/20261220-morimachi-chiikizai-jutaku-hojo/)
-- 2026-12-19 [森町職員採用三次募集｜12月20日締切](https://morimachi.enshu-lifehack.com/blog/20261219-morimachi-shokuin-saiyo-sanjiboshu/)
-- 2026-12-19 [森町の日常生活用具給付｜予算613万円](https://morimachi.enshu-lifehack.com/blog/20261219-morimachi-nichijo-seikatsu-yogu/)
-- 2026-12-19 [森町の重度障害者医療費助成｜月500円](https://morimachi.enshu-lifehack.com/blog/20261219-morimachi-judo-shogaisha-iryo/)
-- 2026-12-19 [森町の備蓄食料4万5千食｜1人2.7食分](https://morimachi.enshu-lifehack.com/blog/20261219-morimachi-bichiku-shokuryo/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
