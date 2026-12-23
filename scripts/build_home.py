@@ -193,6 +193,7 @@ def freshness_section(stats: dict) -> str:
         "各ページの公式リンクで最終確認してください。</p>"
         '<a class="btn" href="https://www.town.morimachi.shizuoka.jp/" target="_blank" '
         'rel="noopener" data-track-click="official_link_click">森町役場の公式サイトを見る</a>'
+        '<p><a href="/life/play-out/hatsumode-hatsuuri-2027/">森町の初詣・初売り2027｜小國神社は駅前の無料駐車場からバスで →</a></p>'
         '<p><a href="/updates/#winter-2026">森町のクリスマス・年末年始のお知らせ（2026〜2027年） →</a></p>'
         '<p><a href="/updates/">申込み・施設予約などの更新記録を見る（2026年10月8日確認） →</a></p>'
         "</section>")
