@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（630本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（634本）
 
 ### 新着記事
 
+- 2026-12-25 [森町の浸水対策3,000万円｜工事はまだ先](https://morimachi.enshu-lifehack.com/blog/20261225-morimachi-shinsui-3000man/)
+- 2026-12-25 [水戸ヶ谷池の改修設計1,700万円｜事業費の9割](https://morimachi.enshu-lifehack.com/blog/20261225-morimachi-mitogayaike/)
+- 2026-12-25 [給食値上げ分は町が半分｜中学校1食45円](https://morimachi.enshu-lifehack.com/blog/20261225-morimachi-kyushoku-neage/)
+- 2026-12-25 [磐田線の頭打ち運賃1,000円｜往復540円増](https://morimachi.enshu-lifehack.com/blog/20261225-morimachi-iwata-sen-unchin/)
 - 2026-12-24 [町道新田赤松線18億6,000万円｜令和12年度まで](https://morimachi.enshu-lifehack.com/blog/20261224-morimachi-shinden-akamatsu/)
 - 2026-12-24 [森町の英語教育3,391.8万円｜ALT5人の内訳](https://morimachi.enshu-lifehack.com/blog/20261224-morimachi-eigo-kyoiku-alt/)
 - 2026-12-24 [森町の電動アシスト補助枠｜予算150万円は50〜75台分](https://morimachi.enshu-lifehack.com/blog/20261224-morimachi-dendo-jitensha-waku/)
@@ -55,10 +59,6 @@
 - 2026-12-23 [森町の手話奉仕員講座｜2年から1年へ](https://morimachi.enshu-lifehack.com/blog/20261223-morimachi-shuwa-hoshin/)
 - 2026-12-23 [森町の配食助成｜1食200円・月15回まで](https://morimachi.enshu-lifehack.com/blog/20261223-morimachi-haishoku-josei/)
 - 2026-12-23 [体験の里アクティ森改修｜1億1,000万円](https://morimachi.enshu-lifehack.com/blog/20261223-morimachi-actymori-kaishu/)
-- 2026-12-22 [森町の天浜線経営助成｜3,799.9万円と14.1％](https://morimachi.enshu-lifehack.com/blog/20261222-morimachi-tenhama-keiei-josei/)
-- 2026-12-22 [森町の多様な保育推進補助｜1,166.8万円](https://morimachi.enshu-lifehack.com/blog/20261222-morimachi-tayona-hoiku-hojo/)
-- 2026-12-22 [森町の民生委員と協力員｜活動費年10万円と1.2万円](https://morimachi.enshu-lifehack.com/blog/20261222-morimachi-minsei-iin-kyoryokuin/)
-- 2026-12-22 [森町のバス路線維持補助｜秋葉線1人573円](https://morimachi.enshu-lifehack.com/blog/20261222-morimachi-bus-rozen-iji-hojo/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
