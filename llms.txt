@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（634本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（638本）
 
 ### 新着記事
 
+- 2026-12-26 [東遠学園分担金4,807万円｜41.2％増の理由](https://morimachi.enshu-lifehack.com/blog/20261226-morimachi-touen-gakuen/)
+- 2026-12-26 [小規模保育の給付は定員1人年242.7万円](https://morimachi.enshu-lifehack.com/blog/20261226-morimachi-shokibo-hoiku-kyufu/)
+- 2026-12-26 [ごみ分担金2件で2億7,314.9万円｜2割増](https://morimachi.enshu-lifehack.com/blog/20261226-morimachi-gomi-buntankin/)
+- 2026-12-26 [遠方分娩の交通費8割・宿泊上限9,000円](https://morimachi.enshu-lifehack.com/blog/20261226-morimachi-bunben-kotsu-shukuhaku/)
 - 2026-12-25 [森町の浸水対策3,000万円｜工事はまだ先](https://morimachi.enshu-lifehack.com/blog/20261225-morimachi-shinsui-3000man/)
 - 2026-12-25 [水戸ヶ谷池の改修設計1,700万円｜事業費の9割](https://morimachi.enshu-lifehack.com/blog/20261225-morimachi-mitogayaike/)
 - 2026-12-25 [給食値上げ分は町が半分｜中学校1食45円](https://morimachi.enshu-lifehack.com/blog/20261225-morimachi-kyushoku-neage/)
@@ -55,10 +59,6 @@
 - 2026-12-24 [森町の英語教育3,391.8万円｜ALT5人の内訳](https://morimachi.enshu-lifehack.com/blog/20261224-morimachi-eigo-kyoiku-alt/)
 - 2026-12-24 [森町の電動アシスト補助枠｜予算150万円は50〜75台分](https://morimachi.enshu-lifehack.com/blog/20261224-morimachi-dendo-jitensha-waku/)
 - 2026-12-24 [森町の茶改植補助2本立て｜730万円と656.5万円](https://morimachi.enshu-lifehack.com/blog/20261224-morimachi-cha-kaishoku-2hon/)
-- 2026-12-23 [森町の有害鳥獣捕獲｜成獣1頭17,000円](https://morimachi.enshu-lifehack.com/blog/20261223-morimachi-yugai-choju-hokaku/)
-- 2026-12-23 [森町の手話奉仕員講座｜2年から1年へ](https://morimachi.enshu-lifehack.com/blog/20261223-morimachi-shuwa-hoshin/)
-- 2026-12-23 [森町の配食助成｜1食200円・月15回まで](https://morimachi.enshu-lifehack.com/blog/20261223-morimachi-haishoku-josei/)
-- 2026-12-23 [体験の里アクティ森改修｜1億1,000万円](https://morimachi.enshu-lifehack.com/blog/20261223-morimachi-actymori-kaishu/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
