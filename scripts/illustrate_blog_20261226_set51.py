@@ -1,0 +1,103 @@
+"""Painterly raster covers/figures for the December 26 set-51 batch (morimachi).
+
+Covers are generated painterly illustrations (no text) embedded as base64 WebP
+in cover.svg, with cover.jpg as the binary. fig1.svg is a portrait composite:
+a different crop of the painterly scene plus a data panel with the article's
+key numbers. fig2.svg is a designed information diagram of the checking
+method. Source rasters live in ../../images next to this working copy.
+"""
+import base64, io, json
+from pathlib import Path
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[1]
+IMG = ROOT.parent / 'images'
+SOURCES = {
+ 'bunben': 'media-generation-warm-painterly-editorial-illus-0-c53787ba-ea17-49b0-a833-1768bde26a5a.webp',
+ 'hoiku': 'media-generation-warm-painterly-editorial-illus-0-4b0c5d9e-2110-4d39-96cb-714512b74d2b.webp',
+ 'gomi': 'media-generation-warm-painterly-editorial-illus-0-6162a4d4-8bdd-4b1e-84c5-f6c2ea8061ab.webp',
+ 'touen': 'media-generation-warm-painterly-editorial-illus-0-857bcae2-4737-45ac-858f-a589a9aeda7e.webp',
+}
+CROP_X = {'bunben': 100, 'hoiku': 250, 'gomi': 100, 'touen': 300}
+PANEL = {
+ 'bunben': ('遠方分娩の交通費・宿泊費助成', ['交通費は合計の8割', '自家用車 1km37円で計算', '宿泊 1泊上限9,000円']),
+ 'hoiku': ('小規模保育の給付 定員1人', ['年242.7万円（定員38人）', '摩耶128.3万円・プティ161.6万円', '差は年齢構成で読む']),
+ 'gomi': ('ごみ分担金2件 合計', ['2億7,314.9万円・増分4,577.3万円', '前年度相当から20.1％増', '一宮処分場 埋立は12月まで']),
+ 'touen': ('東遠学園分担金 4,807万円', ['増分1,402.5万円・41.2％増', '令和8年度から毎日通園の預かり', '給食委託料の見直しも要因']),
+}
+METHOD = {
+ 'bunben': ['予算概要で34.4万円を確認', '議会答弁で60分・30kmを確認', '申請書様式で単価を確認', '距離と宿泊費で助成額を計算'],
+ 'hoiku': ['予算概要で給付費を確認', '議会答弁から定員を逆算', '定員1人あたりを計算', '年齢構成で差を読み解く'],
+ 'gomi': ['予算概要で分担金2件を確認', '議会答弁で増額要因を確認', '合計と増加率を計算', '閉鎖のお知らせで搬入先を確認'],
+ 'touen': ['予算概要で分担金を確認', '増分から前年度相当を逆算', '議会答弁で3要因を確認', '別区分の事業と規模を比較'],
+}
+ACCENT = {'bunben': '#b56576', 'hoiku': '#c46a3a', 'gomi': '#5b7a8c', 'touen': '#5b8c5a'}
+
+def b64_webp(im, quality=60):
+    buf = io.BytesIO()
+    im.save(buf, 'WEBP', quality=quality)
+    return base64.b64encode(buf.getvalue()).decode()
+
+def esc(s):
+    return s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;')
+
+def main():
+    posts = json.loads((ROOT / 'data/blog-batch-2026-12-26-set51.json').read_text(encoding='utf8'))
+    sheet = Image.new('RGB', (900, 1600), 'white')
+    for i, p in enumerate(posts):
+        key = p['key']
+        d = ROOT / 'blog' / p['slug']
+        d.mkdir(parents=True, exist_ok=True)
+        src = Image.open(IMG / SOURCES[key]).convert('RGB')
+        # cover.jpg binary 1200x675
+        cover = src.resize((1200, 675))
+        cover.save(d / 'cover.jpg', quality=76, optimize=True)
+        # cover.svg 1000x560 embedded raster
+        cov = src.resize((1000, 563)).crop((0, 1, 1000, 561))
+        title = esc(p['scene'])
+        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" '
+               f'data-illustration="mori-editorial" role="img" aria-label="{title}。森町の地形と記事の資料を主題にした概念イラスト。">'
+               f'<title>{title}</title><image href="data:image/webp;base64,{b64_webp(cov)}" x="0" y="0" width="1000" height="560" '
+               f'preserveAspectRatio="xMidYMid slice"/></svg>')
+        (d / 'cover.svg').write_text(svg, encoding='utf8')
+        # fig1 portrait: scene crop + data panel
+        x = CROP_X[key]
+        crop = src.crop((x, 0, x + 1502, 1152)).resize((600, 460))
+        head, lines = PANEL[key]
+        rows = ''.join(
+            f'<rect x="36" y="{560 + j * 72}" width="528" height="56" rx="14" fill="#ffffff" stroke="{ACCENT[key]}" stroke-width="3"/>'
+            f'<text x="300" y="{596 + j * 72}" font-family="sans-serif" font-size="27" font-weight="bold" fill="#2c3550" text-anchor="middle">{esc(t)}</text>'
+            for j, t in enumerate(lines))
+        fig1 = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" '
+                f'data-illustration="mori-editorial" role="img" aria-label="{title}と、{esc(head)}の数字パネル。森町の地形と記事の資料を主題にした概念イラスト。">'
+                f'<title>{title}</title>'
+                f'<rect x="0" y="0" width="600" height="800" fill="#fdf6e3"/>'
+                f'<image href="data:image/webp;base64,{b64_webp(crop)}" x="0" y="0" width="600" height="460" preserveAspectRatio="xMidYMid slice"/>'
+                f'<rect x="0" y="460" width="600" height="340" fill="#fdf6e3"/>'
+                f'<text x="300" y="522" font-family="sans-serif" font-size="34" font-weight="bold" fill="{ACCENT[key]}" text-anchor="middle">{esc(head)}</text>'
+                f'{rows}</svg>')
+        (d / 'fig1.svg').write_text(fig1, encoding='utf8')
+        # fig2 portrait information diagram of the checking method
+        steps = ''.join(
+            f'<rect x="48" y="{190 + j * 138}" width="504" height="104" rx="18" fill="#ffffff" stroke="{ACCENT[key]}" stroke-width="3"/>'
+            f'<circle cx="104" cy="{242 + j * 138}" r="30" fill="{ACCENT[key]}"/>'
+            f'<text x="104" y="{254 + j * 138}" font-family="sans-serif" font-size="32" font-weight="bold" fill="#ffffff" text-anchor="middle">{j + 1}</text>'
+            f'<text x="152" y="{254 + j * 138}" font-family="sans-serif" font-size="25" font-weight="bold" fill="#2c3550">{esc(t)}</text>'
+            + (f'<path d="M104 {296 + j * 138} V{326 + j * 138}" stroke="{ACCENT[key]}" stroke-width="6"/>' if j < 3 else '')
+            for j, t in enumerate(METHOD[key]))
+        fig2 = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" '
+                f'data-illustration="mori-editorial" role="img" aria-labelledby="t"><title id="t">{esc(p["method"])}</title>'
+                f'<rect x="0" y="0" width="600" height="800" fill="#eef3ea"/>'
+                f'<text x="300" y="96" font-family="sans-serif" font-size="36" font-weight="bold" fill="#2c3550" text-anchor="middle">調べた手順</text>'
+                f'<text x="300" y="142" font-family="sans-serif" font-size="24" fill="#5a6478" text-anchor="middle">一次資料で数字を確かめる</text>'
+                f'{steps}</svg>')
+        (d / 'fig2.svg').write_text(fig2, encoding='utf8')
+        sheet.paste(cover.resize((300, 169)), (600, i * 400 + 116))
+        sheet.paste(crop.resize((300, 230)), (0, i * 400 + 85))
+    out = ROOT / 'work-records/browser-proof/20261226-set51'
+    out.mkdir(parents=True, exist_ok=True)
+    sheet.save(out / 'illustrations-contact.jpg', quality=92)
+    print('PASS: four painterly covers, fig1 scene+data panels, fig2 method diagrams')
+
+if __name__ == '__main__':
+    main()
