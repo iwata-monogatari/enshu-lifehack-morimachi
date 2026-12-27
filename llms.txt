@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（638本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（642本）
 
 ### 新着記事
 
+- 2026-12-27 [消防分担金3億6,396.1万円｜1世帯年約5.4万円](https://morimachi.enshu-lifehack.com/blog/20261227-morimachi-shobo-buntankin/)
+- 2026-12-27 [後期高齢者医療保険料｜対象額100万円で年148,500円](https://morimachi.enshu-lifehack.com/blog/20261227-morimachi-kouki-hokenryo/)
+- 2026-12-27 [環境性能割は廃止済み｜200万円の車で最大6万円差](https://morimachi.enshu-lifehack.com/blog/20261227-morimachi-kankyo-seinowari/)
+- 2026-12-27 [森町は第2子以降の保育料が無料｜国は2027年9月から](https://morimachi.enshu-lifehack.com/blog/20261227-morimachi-hoikuryo-dai2shi/)
 - 2026-12-26 [東遠学園分担金4,807万円｜41.2％増の理由](https://morimachi.enshu-lifehack.com/blog/20261226-morimachi-touen-gakuen/)
 - 2026-12-26 [小規模保育の給付は定員1人年242.7万円](https://morimachi.enshu-lifehack.com/blog/20261226-morimachi-shokibo-hoiku-kyufu/)
 - 2026-12-26 [ごみ分担金2件で2億7,314.9万円｜2割増](https://morimachi.enshu-lifehack.com/blog/20261226-morimachi-gomi-buntankin/)
@@ -55,10 +59,6 @@
 - 2026-12-25 [水戸ヶ谷池の改修設計1,700万円｜事業費の9割](https://morimachi.enshu-lifehack.com/blog/20261225-morimachi-mitogayaike/)
 - 2026-12-25 [給食値上げ分は町が半分｜中学校1食45円](https://morimachi.enshu-lifehack.com/blog/20261225-morimachi-kyushoku-neage/)
 - 2026-12-25 [磐田線の頭打ち運賃1,000円｜往復540円増](https://morimachi.enshu-lifehack.com/blog/20261225-morimachi-iwata-sen-unchin/)
-- 2026-12-24 [町道新田赤松線18億6,000万円｜令和12年度まで](https://morimachi.enshu-lifehack.com/blog/20261224-morimachi-shinden-akamatsu/)
-- 2026-12-24 [森町の英語教育3,391.8万円｜ALT5人の内訳](https://morimachi.enshu-lifehack.com/blog/20261224-morimachi-eigo-kyoiku-alt/)
-- 2026-12-24 [森町の電動アシスト補助枠｜予算150万円は50〜75台分](https://morimachi.enshu-lifehack.com/blog/20261224-morimachi-dendo-jitensha-waku/)
-- 2026-12-24 [森町の茶改植補助2本立て｜730万円と656.5万円](https://morimachi.enshu-lifehack.com/blog/20261224-morimachi-cha-kaishoku-2hon/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
