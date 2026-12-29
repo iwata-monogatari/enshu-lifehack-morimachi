@@ -29,6 +29,15 @@
 #winter-2026 .sources a{text-decoration:underline;text-underline-offset:.2em;padding:.25rem 0}
 #winter-2026 details{margin-top:1.25rem}
 #winter-2026 summary{cursor:pointer;font-weight:700;padding:.5rem 0}
+#winter-2026 .with-photo figure{margin:.75rem 0 0;max-width:30rem}
+#winter-2026 .with-photo img{display:block;width:100%;height:auto;border-radius:8px}
+#winter-2026 .with-photo figcaption{margin-top:.45rem;font-size:.9rem;line-height:1.55;color:#485964}
+#winter-2026 .with-photo figcaption a{text-decoration:underline;text-underline-offset:.15em}
+@media(min-width:761px){
+  #winter-2026 li.with-photo{display:grid;grid-template-columns:15rem minmax(0,1fr);grid-template-rows:auto 1fr;row-gap:0}
+  #winter-2026 .with-photo>div{grid-area:1 / 2 / 3 / 3}
+  #winter-2026 .with-photo figure{grid-area:2 / 1;margin-top:.35rem}
+}
 @media(max-width:760px){
   #winter-2026 li{display:block;padding:.95rem}
   #winter-2026 nav{gap:.45rem}

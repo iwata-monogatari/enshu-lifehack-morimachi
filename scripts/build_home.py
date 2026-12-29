@@ -259,14 +259,21 @@ def winter_highlights() -> str:
         ("winter-fujie", "藤江勝太郎特別展", "2027-01-18"),
     ]
     links = []
+    credits = []
     for key, label, until in picks:
         event = events[key]
         date = re.sub(r"（[^）]*）", "", event["when"])
         hours = event["hours"]
         if key == "winter-fujie":
             hours += "（12・13日は休館、17日は16:00まで）"
+        image = photo_class = ""
+        if photo := event.get("photo"):
+            photo_class = ' class="with-photo"'
+            image = (f'<img src="{esc(photo["src"])}" alt="{esc(photo["alt"])}" '
+                     'width="480" height="320" decoding="async">')
+            credits.append(f'<a href="{esc(photo["source"])}">{esc(photo["subject"])}</a>')
         links.append(
-            f'<a href="/updates/#{key}" data-until="{until}T00:00:00+09:00">'
+            f'<a{photo_class} href="/updates/#{key}" data-until="{until}T00:00:00+09:00">{image}'
             f'<b>{esc(date)}</b><strong>{esc(label)}</strong><span>{esc(hours)}</span></a>'
         )
     return f"""<aside class="home-winter" aria-labelledby="winter-title" data-until="2027-01-18T00:00:00+09:00">
@@ -294,6 +301,11 @@ def winter_highlights() -> str:
 </div>
 </div>
 <div class="winter-picks">{"".join(links)}</div>
+<details class="winter-credits" data-until="2027-01-04T00:00:00+09:00">
+<summary>大洞院の写真・出典（2012年撮影）</summary>
+<p>「紅葉 - 大洞院」（{"・".join(credits)}）　撮影：nubobo（2012年12月1日、Flickr）<br>
+<a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>　縮小・WebP変換</p>
+</details>
 <div class="winter-more">
 <a href="/updates/#winter-2026" data-track-click="home_winter_2026">全日程を見る <span aria-hidden="true">→</span></a>
 <a href="/updates/#winter-life">休館・ごみの持ち込み</a>
@@ -319,7 +331,7 @@ def build() -> str:
 <link rel="stylesheet" href="/assets/home-blog.css?v=20261026festival">
 {CSS}
 <link rel="stylesheet" href="/assets/search-tools.css?v=20260806a">
-<link rel="stylesheet" href="/assets/home-guide.css?v=20261229photo">
+<link rel="stylesheet" href="/assets/home-guide.css?v=20261229daitoin">
 </head>
 <body class="hub home">
 <!-- PART:header:START -->{PARTS['header']}<!-- PART:header:END -->

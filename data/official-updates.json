@@ -280,6 +280,12 @@
           },
           {
             "id": "winter-bell",
+            "photo": {
+              "src": "/assets/guide-photos/fl-8266374093.webp",
+              "alt": "大洞院の石積みの上に立つ鐘楼と参道",
+              "subject": "鐘楼",
+              "source": "https://www.flickr.com/photos/nubobo/8266374093/"
+            },
             "when": "12月31日（木）",
             "title": "大洞院の除夜の鐘",
             "place": "大洞院（森町橘249）",
@@ -301,6 +307,12 @@
         "entries": [
           {
             "id": "winter-mochi",
+            "photo": {
+              "src": "/assets/guide-photos/fl-8267444034.webp",
+              "alt": "大洞院の瓦屋根の本堂と入口の石段",
+              "subject": "本堂",
+              "source": "https://www.flickr.com/photos/nubobo/8267444034/"
+            },
             "when": "1月1日（金・祝）〜3日（日）",
             "title": "無病息災の餅焼きと大洞院マルシェ",
             "place": "大洞院 境内（森町橘249）",

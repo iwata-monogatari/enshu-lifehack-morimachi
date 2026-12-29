@@ -41,8 +41,17 @@ def seasonal_section(doc):
             links = ''.join(seasonal_link(label, href) for label, href in row['links'])
             where = f'<p class="venue">{esc(row["place"])}</p>' if row.get('place') else ''
             when = f'<p class="when">{esc(row["when"])}<span>{esc(row["hours"])}</span></p>' if row.get('when') else ''
-            rows.append(f'<li id="{esc(row["id"])}">{when}<div><h3>{esc(row["title"])}</h3>{where}'
-                        f'<p>{esc(row["summary"])}</p><p class="sources">{links}</p></div></li>')
+            figure = photo_class = ''
+            if photo := row.get('photo'):
+                photo_class = ' class="with-photo"'
+                figure = (f'<figure><img src="{esc(photo["src"])}" alt="{esc(photo["alt"])}" '
+                          'width="480" height="320" loading="lazy" decoding="async">'
+                          f'<figcaption>大洞院の{esc(photo["subject"])}（2012年12月1日）<br>'
+                          f'<a href="{esc(photo["source"])}">nubobo「紅葉 - 大洞院」</a>（Flickr）'
+                          ' ／ <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>'
+                          ' ／ 縮小・WebP変換</figcaption></figure>')
+            rows.append(f'<li id="{esc(row["id"])}"{photo_class}>{when}<div><h3>{esc(row["title"])}</h3>{where}'
+                        f'<p>{esc(row["summary"])}</p><p class="sources">{links}</p></div>{figure}</li>')
         heading = f'<h2 id="{esc(group["id"])}">{esc(group["title"])}</h2>'
         body = '<ul class="winter-list">' + ''.join(rows) + '</ul>'
         if group.get('archive'):
@@ -90,7 +99,7 @@ def main():
     if seasonal:
         desc = '静岡県森町の2026年末〜2027年始のイベントを日付順に紹介。文化会館のイルミネーション、大洞院の除夜の鐘と餅焼き、小國神社の田遊祭、初詣バスの最終便、年末年始の休館やごみ搬入も確認できます。'
     review_heading = 'h2' if seasonal else 'h1'
-    page_style = STYLE.replace('20261008', '20261229') if seasonal else STYLE
+    page_style = STYLE.replace('20261008', '20261229daitoin') if seasonal else STYLE
     html = f'''<!doctype html><html lang="ja"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(doc["seasonal"]["title"]) if seasonal else "森町公式情報の更新まとめ｜2026年10月確認"} | 森町ライフハック</title>
