@@ -262,9 +262,12 @@ def winter_highlights() -> str:
     for key, label, until in picks:
         event = events[key]
         date = re.sub(r"（[^）]*）", "", event["when"])
+        hours = event["hours"]
+        if key == "winter-fujie":
+            hours += "（12・13日は休館、17日は16:00まで）"
         links.append(
             f'<a href="/updates/#{key}" data-until="{until}T00:00:00+09:00">'
-            f'<b>{esc(date)}</b><strong>{esc(label)}</strong><span>{esc(event["hours"])}</span></a>'
+            f'<b>{esc(date)}</b><strong>{esc(label)}</strong><span>{esc(hours)}</span></a>'
         )
     return f"""<aside class="home-winter" aria-labelledby="winter-title" data-until="2027-01-18T00:00:00+09:00">
 <h2 id="winter-title">年末年始のイベント <span>2026〜2027年</span></h2>
