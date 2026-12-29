@@ -22789,7 +22789,7 @@
   "has_faq_jsonld": false,
   "has_breadcrumb_jsonld": false,
   "exposes_raw_keys": false,
-  "bytes": 54323,
+  "bytes": 55597,
   "action": "rewrite",
   "merge_target": "",
   "priority": "P0",

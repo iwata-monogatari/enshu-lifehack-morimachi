@@ -271,6 +271,28 @@ def winter_highlights() -> str:
         )
     return f"""<aside class="home-winter" aria-labelledby="winter-title" data-until="2027-01-18T00:00:00+09:00">
 <h2 id="winter-title">年末年始のイベント <span>2026〜2027年</span></h2>
+<div class="winter-shrine" data-until="2027-01-12T00:00:00+09:00">
+<img src="/shrine/shrines/s4410001/oguni-shrine-main-hall-480.webp" width="480" height="360" alt="小國神社の拝殿">
+<div class="shrine-info">
+<h3>小國神社の初詣</h3>
+<div class="shrine-hours" data-until="2027-01-02T00:00:00+09:00">
+<div><b>ご祈祷受付</b><span>12/31 22:00〜1/1 19:00</span></div>
+<div><b>お守り授与</b><span>12/31 22:30〜1/1 22:00</span></div>
+</div>
+<div class="shrine-hours" data-until="2027-01-04T00:00:00+09:00">
+<div><b>ご祈祷受付</b><span>1/2・3　6:40〜18:30</span></div>
+<div><b>お守り授与</b><span>1/2 6:40〜21:00<br>1/3 6:40〜20:30</span></div>
+</div>
+<div class="shrine-hours" data-until="2027-01-11T00:00:00+09:00">
+<b>ご祈祷受付・お守り授与</b>
+<div>1/4 7:00〜16:30　1/5〜10 8:00〜16:00</div>
+</div>
+</div>
+<div class="shrine-links">
+<a href="https://okunijinja.or.jp/goannai/3080.html/" aria-label="小國神社公式で日別の受付時間を見る">日別の受付時間 <span aria-hidden="true">↗</span></a>
+<a href="/life/play-out/hatsumode-hatsuuri-2027/#local" aria-label="小國神社の初詣バス・駐車場（1月1日〜11日）">初詣バス・駐車場 <span aria-hidden="true">→</span></a>
+</div>
+</div>
 <div class="winter-picks">{"".join(links)}</div>
 <div class="winter-more">
 <a href="/updates/#winter-2026" data-track-click="home_winter_2026">全日程を見る <span aria-hidden="true">→</span></a>
@@ -297,7 +319,7 @@ def build() -> str:
 <link rel="stylesheet" href="/assets/home-blog.css?v=20261026festival">
 {CSS}
 <link rel="stylesheet" href="/assets/search-tools.css?v=20260806a">
-<link rel="stylesheet" href="/assets/home-guide.css?v=20261229winter">
+<link rel="stylesheet" href="/assets/home-guide.css?v=20261229hatsu">
 </head>
 <body class="hub home">
 <!-- PART:header:START -->{PARTS['header']}<!-- PART:header:END -->

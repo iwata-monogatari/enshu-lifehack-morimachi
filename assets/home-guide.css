@@ -96,6 +96,44 @@ body.home .winter-more a {
 }
 body.home .winter-more a:first-child { font-weight: 800; }
 body.home .winter-more a:focus-visible { outline-offset: 0; }
+/* 小國神社の初詣。期間が終わった行は search-app.js が hidden にする。 */
+body.home .winter-shrine:not([hidden]) {
+  display: grid; grid-template-columns: minmax(0,1fr); align-items: center; gap: .55rem;
+  padding: .65rem .75rem; color: #173e34; background: #f2f8f2; border-bottom: 1px solid #dec79f;
+}
+body.home .winter-shrine img { display: none; }
+body.home .winter-shrine h3 {
+  padding: 0; margin: 0 0 .2rem; border: 0; color: #104f3d; font-size: 1.3rem; line-height: 1.4;
+}
+body.home .shrine-hours { font-size: 1rem; line-height: 1.65; font-variant-numeric: tabular-nums; }
+body.home .shrine-hours:not([hidden]) ~ .shrine-hours { display: none; }
+body.home .shrine-hours > div { display: flex; flex-wrap: wrap; column-gap: .75rem; }
+body.home .shrine-links { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,9.25rem),1fr)); gap: .4rem; }
+body.home .shrine-links a {
+  display: flex; justify-content: center; align-items: center; gap: .3rem; border: 1px solid #17644d;
+  border-radius: 8px; padding: .35rem; min-height: 44px; font-size: 1rem; font-weight: 700;
+  color: #10563e; background: #fff;
+}
+body.home .shrine-links a:first-child { color: white; background: #135d47; }
+body.home .shrine-links a:hover { text-decoration: underline; text-underline-offset: .18em; }
+@container winter (16rem <= width < 20.5rem) {
+  body.home .winter-shrine:not([hidden]) { padding-inline: .6rem; }
+  body.home .shrine-hours { font-size: .94rem; }
+  body.home .shrine-hours > div { column-gap: .45rem; }
+  body.home .shrine-links { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  body.home .shrine-links a { font-size: .9rem; gap: .1rem; padding-inline: .15rem; }
+}
+@container winter (min-width: 32rem) {
+  body.home .winter-shrine:not([hidden]) { grid-template-columns: 8.5rem minmax(0,1fr); column-gap: 1.1rem; }
+  body.home .winter-shrine img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 8px; grid-row: span 2; }
+}
+@container winter (min-width: 48rem) {
+  body.home .winter-shrine:not([hidden]) { grid-template-columns: 10rem minmax(0,1fr) 14rem; padding: .7rem 1.15rem; }
+  body.home .winter-shrine img { grid-row: auto; height: 6.4rem; }
+  body.home .winter-shrine h3 { font-size: 1.48rem; }
+  body.home .shrine-hours { font-size: 1.05rem; }
+  body.home .shrine-links a { justify-content: space-between; padding-inline: .85rem; }
+}
 body.home .winter-picks { display: grid; grid-template-columns: minmax(0,1fr); padding: 0 .75rem; }
 body.home .winter-picks a:not([hidden]) {
   display: grid; align-items: center; grid-template-columns: minmax(0,1fr) auto; gap: .05rem .5rem;
