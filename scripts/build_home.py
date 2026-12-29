@@ -246,6 +246,36 @@ def stats() -> dict:
     }
 
 
+def winter_highlights() -> str:
+    """詳細ページと同じ日程・時刻を使い、終了日の翌朝0時に各案内を下げる。"""
+    data = json.loads((ROOT / "data" / "official-updates.json").read_text(encoding="utf-8"))
+    events = {e["id"]: e for g in data["seasonal"]["groups"] for e in g["entries"]}
+    picks = [
+        ("winter-bell", "大洞院の除夜の鐘", "2027-01-01"),
+        ("winter-mochi", "大洞院の餅焼きとマルシェ", "2027-01-04"),
+        ("winter-taasobi", "小國神社の田遊祭", "2027-01-04"),
+        ("winter-calligraphy", "森町書道会の新春書展", "2027-01-12"),
+        ("winter-children", "おはなしぶらんこ・絵手紙教室", "2027-01-10"),
+        ("winter-fujie", "藤江勝太郎特別展", "2027-01-18"),
+    ]
+    links = []
+    for key, label, until in picks:
+        event = events[key]
+        date = re.sub(r"（[^）]*）", "", event["when"])
+        links.append(
+            f'<a href="/updates/#{key}" data-until="{until}T00:00:00+09:00">'
+            f'<b>{esc(date)}</b><strong>{esc(label)}</strong><span>{esc(event["hours"])}</span></a>'
+        )
+    return f"""<aside class="home-winter" aria-labelledby="winter-title" data-until="2027-01-18T00:00:00+09:00">
+<h2 id="winter-title">年末年始のイベント <span>2026〜2027年</span></h2>
+<div class="winter-picks">{"".join(links)}</div>
+<div class="winter-more">
+<a href="/updates/#winter-2026" data-track-click="home_winter_2026">全日程を見る <span aria-hidden="true">→</span></a>
+<a href="/updates/#winter-life">休館・ごみの持ち込み</a>
+</div>
+</aside>"""
+
+
 def build() -> str:
     st = stats()
     posts = json.loads((ROOT / 'data' / 'blog-posts.json').read_text(encoding='utf-8'))['posts']
@@ -264,12 +294,13 @@ def build() -> str:
 <link rel="stylesheet" href="/assets/home-blog.css?v=20261026festival">
 {CSS}
 <link rel="stylesheet" href="/assets/search-tools.css?v=20260806a">
-<link rel="stylesheet" href="/assets/home-guide.css?v=20261212">
+<link rel="stylesheet" href="/assets/home-guide.css?v=20261229winter">
 </head>
 <body class="hub home">
 <!-- PART:header:START -->{PARTS['header']}<!-- PART:header:END -->
 <main><div class="wrap">
 
+{winter_highlights()}
 <section class="hero" aria-labelledby="mori-heading">
 <figure class="hero-visual">
 <picture>
@@ -304,9 +335,6 @@ def build() -> str:
 <a class="to-urgent" href="#urgent-title">急ぎの相談先</a>
 </nav>
 {emergency_section()}
-<aside class="home-winter" data-until="2027-01-18T00:00:00+09:00">
-<a href="/updates/#winter-2026" data-track-click="home_winter_2026"><span>2026〜2027年</span><strong>年末年始のイベント｜除夜の鐘・餅焼き・初詣</strong><span>休館・ごみの持ち込み</span><span aria-hidden="true">→</span></a>
-</aside>
 
 <section class="family-guide" aria-labelledby="family-title">
 <h2 id="family-title">森町に実家がある方へ</h2>
