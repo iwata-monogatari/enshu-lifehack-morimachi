@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（650本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（654本）
 
 ### 新着記事
 
+- 2026-12-30 [図書館指定管理2,474.4万円と休館日](https://morimachi.enshu-lifehack.com/blog/20261230-morimachi-toshokan-shiteikanri/)
+- 2026-12-30 [三倉の地籍調査0.31k㎡に2,372万円](https://morimachi.enshu-lifehack.com/blog/20261230-morimachi-mikura-chiseki/)
+- 2026-12-30 [文化会館舞台照明4,994万円の更新](https://morimachi.enshu-lifehack.com/blog/20261230-morimachi-bunka-kaikan-shomei/)
+- 2026-12-30 [天方避難所備品480.7万円と防災倉庫](https://morimachi.enshu-lifehack.com/blog/20261230-morimachi-amagata-hinanjo-bihin/)
 - 2026-12-29 [幼稚園通園補助 9.9万円](https://morimachi.enshu-lifehack.com/blog/20261229-morimachi-yochien-tsuen-hojo/)
 - 2026-12-29 [森っ子お助け隊 予算50万円](https://morimachi.enshu-lifehack.com/blog/20261229-morimachi-morikko-otasuketai/)
 - 2026-12-29 [看護学校分担金 1,347.8万円](https://morimachi.enshu-lifehack.com/blog/20261229-morimachi-kango-buntankin/)
@@ -55,10 +59,6 @@
 - 2026-12-28 [三倉・天方通学バス 町負担824.4万円](https://morimachi.enshu-lifehack.com/blog/20261228-morimachi-tsugaku-bus/)
 - 2026-12-28 [保育給食費助成 月5,500円上限](https://morimachi.enshu-lifehack.com/blog/20261228-morimachi-kyushoku-josei/)
 - 2026-12-28 [延長保育19時まで 園は2か所](https://morimachi.enshu-lifehack.com/blog/20261228-morimachi-enchou-hoiku/)
-- 2026-12-27 [消防分担金3億6,396.1万円｜1世帯年約5.4万円](https://morimachi.enshu-lifehack.com/blog/20261227-morimachi-shobo-buntankin/)
-- 2026-12-27 [後期高齢者医療保険料｜対象額100万円で年148,500円](https://morimachi.enshu-lifehack.com/blog/20261227-morimachi-kouki-hokenryo/)
-- 2026-12-27 [環境性能割は廃止済み｜200万円の車で最大6万円差](https://morimachi.enshu-lifehack.com/blog/20261227-morimachi-kankyo-seinowari/)
-- 2026-12-27 [森町は第2子以降の保育料が無料｜国は2027年9月から](https://morimachi.enshu-lifehack.com/blog/20261227-morimachi-hoikuryo-dai2shi/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
