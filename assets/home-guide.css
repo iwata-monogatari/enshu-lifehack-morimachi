@@ -101,7 +101,10 @@ body.home .winter-shrine:not([hidden]) {
   display: grid; grid-template-columns: minmax(0,1fr); align-items: center; gap: .55rem;
   padding: .65rem .75rem; color: #173e34; background: #f2f8f2; border-bottom: 1px solid #dec79f;
 }
-body.home .winter-shrine img { display: none; }
+body.home .winter-shrine img {
+  display: block; width: 100%; height: auto; aspect-ratio: 14 / 5;
+  object-fit: cover; border-radius: 8px;
+}
 body.home .winter-shrine h3 {
   padding: 0; margin: 0 0 .2rem; border: 0; color: #104f3d; font-size: 1.3rem; line-height: 1.4;
 }
@@ -125,7 +128,7 @@ body.home .shrine-links a:hover { text-decoration: underline; text-underline-off
 }
 @container winter (min-width: 32rem) {
   body.home .winter-shrine:not([hidden]) { grid-template-columns: 8.5rem minmax(0,1fr); column-gap: 1.1rem; }
-  body.home .winter-shrine img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 8px; grid-row: span 2; }
+  body.home .winter-shrine img { height: 100%; aspect-ratio: auto; grid-row: span 2; }
 }
 @container winter (min-width: 48rem) {
   body.home .winter-shrine:not([hidden]) { grid-template-columns: 10rem minmax(0,1fr) 14rem; padding: .7rem 1.15rem; }

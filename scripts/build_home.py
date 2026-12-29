@@ -319,7 +319,7 @@ def build() -> str:
 <link rel="stylesheet" href="/assets/home-blog.css?v=20261026festival">
 {CSS}
 <link rel="stylesheet" href="/assets/search-tools.css?v=20260806a">
-<link rel="stylesheet" href="/assets/home-guide.css?v=20261229hatsu">
+<link rel="stylesheet" href="/assets/home-guide.css?v=20261229photo">
 </head>
 <body class="hub home">
 <!-- PART:header:START -->{PARTS['header']}<!-- PART:header:END -->
