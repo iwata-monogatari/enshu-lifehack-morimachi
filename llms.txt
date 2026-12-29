@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（646本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（650本）
 
 ### 新着記事
 
+- 2026-12-29 [幼稚園通園補助 9.9万円](https://morimachi.enshu-lifehack.com/blog/20261229-morimachi-yochien-tsuen-hojo/)
+- 2026-12-29 [森っ子お助け隊 予算50万円](https://morimachi.enshu-lifehack.com/blog/20261229-morimachi-morikko-otasuketai/)
+- 2026-12-29 [看護学校分担金 1,347.8万円](https://morimachi.enshu-lifehack.com/blog/20261229-morimachi-kango-buntankin/)
+- 2026-12-29 [天宮団地斜面対策 1億1,248万円](https://morimachi.enshu-lifehack.com/blog/20261229-morimachi-amamiya-shamen/)
 - 2026-12-28 [要支援児童加配補助 上限月4.8万円](https://morimachi.enshu-lifehack.com/blog/20261228-morimachi-yoshien-hoiku/)
 - 2026-12-28 [三倉・天方通学バス 町負担824.4万円](https://morimachi.enshu-lifehack.com/blog/20261228-morimachi-tsugaku-bus/)
 - 2026-12-28 [保育給食費助成 月5,500円上限](https://morimachi.enshu-lifehack.com/blog/20261228-morimachi-kyushoku-josei/)
@@ -55,10 +59,6 @@
 - 2026-12-27 [後期高齢者医療保険料｜対象額100万円で年148,500円](https://morimachi.enshu-lifehack.com/blog/20261227-morimachi-kouki-hokenryo/)
 - 2026-12-27 [環境性能割は廃止済み｜200万円の車で最大6万円差](https://morimachi.enshu-lifehack.com/blog/20261227-morimachi-kankyo-seinowari/)
 - 2026-12-27 [森町は第2子以降の保育料が無料｜国は2027年9月から](https://morimachi.enshu-lifehack.com/blog/20261227-morimachi-hoikuryo-dai2shi/)
-- 2026-12-26 [東遠学園分担金4,807万円｜41.2％増の理由](https://morimachi.enshu-lifehack.com/blog/20261226-morimachi-touen-gakuen/)
-- 2026-12-26 [小規模保育の給付は定員1人年242.7万円](https://morimachi.enshu-lifehack.com/blog/20261226-morimachi-shokibo-hoiku-kyufu/)
-- 2026-12-26 [ごみ分担金2件で2億7,314.9万円｜2割増](https://morimachi.enshu-lifehack.com/blog/20261226-morimachi-gomi-buntankin/)
-- 2026-12-26 [遠方分娩の交通費8割・宿泊上限9,000円](https://morimachi.enshu-lifehack.com/blog/20261226-morimachi-bunben-kotsu-shukuhaku/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
