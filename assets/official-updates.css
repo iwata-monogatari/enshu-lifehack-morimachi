@@ -9,3 +9,29 @@
 .official-update-list{max-width:900px}
 .official-update-list>.official-update-item{padding:24px 0}
 @media(max-width:600px){.official-updates{padding:15px}.official-update-heading{font-size:1.1rem}.official-update-item h3{font-size:1.03rem}}
+
+#winter-2026{margin:1rem 0 2rem;overflow-wrap:anywhere;scroll-margin-top:1rem}
+#winter-2026 h1{line-height:1.45;text-wrap:balance}
+#winter-2026 h1 span{display:inline-block;font-size:.86em}
+#winter-2026 .when span{display:block}
+#winter-2026 .mini{color:#50636c;margin:.6rem 0 1rem}
+#winter-2026 nav,.winter-list .sources{display:flex;flex-wrap:wrap;gap:.4rem .8rem}
+#winter-2026 nav a{background:#e1eef4;color:#124e66;font-weight:700;padding:.5rem .9rem;border-radius:.45rem}
+#winter-2026 h2{scroll-margin-top:1rem;font-size:1.25rem}
+#winter-2026 .winter-list{list-style:none;padding:0;margin:0;background:#fff;border:1px solid #d5e1e5;border-radius:12px}
+#winter-2026 li{display:flex;gap:1rem;margin:0;padding:1.2rem;scroll-margin-top:1rem}
+#winter-2026 li+li{border-top:1px solid #d5e1e5}
+#winter-2026 li p{margin:0 0 .45rem}
+#winter-2026 li .when{flex:0 0 15rem;color:#86401e;font-weight:700;font-variant-numeric:tabular-nums}
+#winter-2026 li h3{font-size:1.15rem;line-height:1.55;margin:0 0 .25rem}
+#winter-2026 li .venue{color:#405967;font-weight:600}
+#winter-2026 li .sources{margin:0;gap:.25rem 1rem}
+#winter-2026 .sources a{text-decoration:underline;text-underline-offset:.2em;padding:.25rem 0}
+#winter-2026 details{margin-top:1.25rem}
+#winter-2026 summary{cursor:pointer;font-weight:700;padding:.5rem 0}
+@media(max-width:760px){
+  #winter-2026 li{display:block;padding:.95rem}
+  #winter-2026 nav{gap:.45rem}
+  #winter-2026 nav a{padding:.45rem .65rem}
+  #winter-2026 h1{font-size:clamp(1.15rem,6vw,1.4rem)}
+}

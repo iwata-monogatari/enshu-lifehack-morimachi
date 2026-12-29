@@ -234,12 +234,198 @@
   ],
   "seasonal": {
     "checked_at": "2026-11-25",
-    "title": "静岡県森町のクリスマスイベント・年末年始のお知らせ（2026〜2027年）",
-    "intro": "町や主催者の資料で確認できた親子向けクリスマス行事と、年末年始の休館・ごみ持ち込みをまとめました。年間予定は変更される場合があります。2027年1月1日〜11日の初詣バスは秋葉バスが発表済みです。町全体の年末年始業務表は未確認です。",
+    "title": "静岡県森町の年末年始イベント（2026〜2027年）",
+    "intro": "大みそかは大洞院で除夜の鐘、三が日は餅焼きとマルシェ。夕方から出かけるなら、森町文化会館の広場で1月10日までイルミネーションを楽しめます。",
     "groups": [
       {
+        "id": "winter-year-end",
+        "title": "年末と大みそか",
+        "label": "年末",
+        "entries": [
+          {
+            "id": "winter-lights",
+            "when": "12月1日（火）〜1月10日（日）",
+            "title": "お祭り広場のイルミネーション",
+            "place": "森町文化会館 お祭り広場（森町森1485）",
+            "summary": "町の有志が広場を光で彩ります。点灯するのは屋外です。12月28日〜1月4日は文化会館が休館するので、館内での待ち合わせは避けましょう。",
+            "links": [
+              [
+                "町内かいらん 15ページ（PDF）",
+                "https://www.town.morimachi.shizuoka.jp/material/files/group/2/20261215.pdf#page=15"
+              ]
+            ],
+            "hours": "17:00〜21:00"
+          },
+          {
+            "id": "winter-oguni",
+            "when": "12月31日（木）",
+            "title": "師走大祓式と除夜祭",
+            "place": "小國神社 社務所前庭（森町一宮3956-1）",
+            "summary": "神社の例年の案内では予約不要です。大祓式に続いて拝殿で除夜祭があります。この日の秋葉バスはDダイヤで、小國神社前発は13:00の1便だけです。参列後の帰りの足を先に決めておきましょう。",
+            "links": [
+              [
+                "小國神社公式の大祓案内",
+                "https://www.okunijinja.or.jp/ooharae/"
+              ],
+              [
+                "秋葉バスの12月運行カレンダー（PDF）",
+                "https://akihabus.sakura.ne.jp/okunijinja_calendar_2026fall.pdf"
+              ],
+              [
+                "秋葉バスのDダイヤ時刻表（PDF）",
+                "https://akihabus.sakura.ne.jp/20261001_okunijinjaline.pdf"
+              ]
+            ],
+            "hours": "14:30までに集合・15:00開式"
+          },
+          {
+            "id": "winter-bell",
+            "when": "12月31日（木）",
+            "title": "大洞院の除夜の鐘",
+            "place": "大洞院（森町橘249）",
+            "summary": "23:45に住職が最初の鐘をつき、その後は整理券の順に鐘をつけます。鐘をつきたい方は先に整理券を受け取ってください。夜の境内には暗い階段があります。",
+            "links": [
+              [
+                "大洞院の整理券と鐘つきの案内",
+                "https://daitoin.jp/news/joya-no-kane-annai-2026/"
+              ]
+            ],
+            "hours": "23:30から整理券配布"
+          }
+        ]
+      },
+      {
+        "id": "winter-new-year",
+        "title": "お正月の三が日",
+        "label": "三が日",
+        "entries": [
+          {
+            "id": "winter-mochi",
+            "when": "1月1日（金・祝）〜3日（日）",
+            "title": "無病息災の餅焼きと大洞院マルシェ",
+            "place": "大洞院 境内（森町橘249）",
+            "summary": "「消えずの灯明」から火を移して焼いたお餅を味わえます。マルシェには石松汁や甘酒、お汁粉も並びます。夜の外出が難しい家族と一緒なら、三が日の昼間に出かけられます。",
+            "links": [
+              [
+                "大洞院の三が日の案内",
+                "https://daitoin.jp/news/sanganichi-annai-2027/"
+              ]
+            ],
+            "hours": "各日8:30〜15:30"
+          },
+          {
+            "id": "winter-taasobi",
+            "when": "1月3日（日）",
+            "title": "小國神社の田遊祭（たあそびさい）",
+            "place": "小國神社（森町一宮3956-1）",
+            "summary": "田作りから稲刈りまでを演じ、一年の豊作を祈る神事です。JR袋井駅へ直行する帰りのバスは開始前の12:30が最終です。遠州森駅前・臨時駐車場行きは別の乗り場から14:30が最終です。",
+            "links": [
+              [
+                "小國神社の新春行事",
+                "https://okunijinja.or.jp/"
+              ],
+              [
+                "秋葉バスの初詣ダイヤ",
+                "https://okuni-jinja-line.akihabus.co.jp/"
+              ],
+              [
+                "初詣のバス・帰りの最終便（2027年1月1日〜11日）",
+                "/guide/okuni-jinja-hatsumode/"
+              ]
+            ],
+            "hours": "13:00から"
+          }
+        ]
+      },
+      {
+        "id": "winter-weekend",
+        "title": "1月の連休に楽しめる催し",
+        "label": "1月の連休",
+        "entries": [
+          {
+            "id": "winter-calligraphy",
+            "when": "1月8日（金）〜11日（月・祝）",
+            "title": "森町書道会「新春書展」",
+            "place": "森町文化会館（森町森1485）",
+            "summary": "入場無料の書道展です。初日の8日は午後から、9日〜11日は9:00からです。閉場時刻は文化会館（0538-85-1111）にご確認ください。",
+            "links": [
+              [
+                "町内かいらん 15ページ（PDF）",
+                "https://www.town.morimachi.shizuoka.jp/material/files/group/2/20261215.pdf#page=15"
+              ]
+            ],
+            "hours": "初日は午後から"
+          },
+          {
+            "id": "winter-children",
+            "when": "1月9日（土）",
+            "title": "おはなしぶらんこ・絵手紙教室",
+            "place": "森町児童館（森町森50-1 保健福祉センター2階）",
+            "summary": "10:30からは「おはなしぶらんこ」、14:30からは「絵手紙教室」です。対象年齢や持ち物は児童館（0538-85-2839）へお問い合わせください。",
+            "links": [
+              [
+                "もりまちじどうかんだより 10ページ（PDF）",
+                "https://www.town.morimachi.shizuoka.jp/material/files/group/2/20261215.pdf#page=10"
+              ]
+            ],
+            "hours": "10:30から・14:30から"
+          },
+          {
+            "id": "winter-fujie",
+            "when": "1月9日（土）〜17日（日）",
+            "title": "藤江勝太郎特別展",
+            "place": "日本烏龍紅茶会社発祥の地 フジヤ（森町城下369-2）",
+            "summary": "藤江家に伝わる掛け軸や茶道具を通して、勝太郎の歩みをたどる展示です。12日（火）と13日（水）は休館。最終日の17日（日）は16:00までです。",
+            "links": [
+              [
+                "町内かいらん 17ページ（PDF）",
+                "https://www.town.morimachi.shizuoka.jp/material/files/group/2/20261215.pdf#page=17"
+              ]
+            ],
+            "hours": "9:00〜17:00"
+          }
+        ]
+      },
+      {
+        "id": "winter-life",
+        "title": "年末年始の休館・ごみの持ち込み",
+        "entries": [
+          {
+            "id": "winter-closures",
+            "title": "森町立図書館と森町文化会館：12月28日〜翌年1月4日休館",
+            "summary": "両施設の通常の年末年始休館日です。臨時変更や休館後の開館日は、それぞれの施設の案内をご確認ください。町役場の業務日程ではありません。",
+            "links": [
+              [
+                "森町立図書館の利用案内",
+                "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/toshokan/916.html"
+              ],
+              [
+                "森町文化会館の利用案内",
+                "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/bunkakaikan/bunka/904.html"
+              ]
+            ]
+          },
+          {
+            "id": "winter-waste",
+            "title": "中遠クリーンセンター・中遠広域粗大ごみ処理施設：12月29日〜翌年1月3日は直接搬入不可",
+            "summary": "共用する2施設について、袋井市の2026年末年始搬入表で確認しました。森町の地区集積所の収集日とは別です。集積所に出す場合は町の地区別カレンダーをご確認ください。",
+            "links": [
+              [
+                "袋井市のごみ処理施設・年末年始搬入表",
+                "https://www.city.fukuroi.shizuoka.jp/soshiki/31/gomi/11394.html"
+              ],
+              [
+                "森町の収集日カレンダー",
+                "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/juminseikatsuka/seikatsukankyokakari/1/1/692.html"
+              ]
+            ]
+          }
+        ],
+        "label": "休館・ごみ"
+      },
+      {
         "id": "winter-christmas",
-        "title": "2026年12月のクリスマスイベント（町の年間予定）",
+        "title": "クリスマス行事の記録（2026年12月・予定日経過）",
         "entries": [
           {
             "id": "winter-sukusuku",
@@ -278,67 +464,10 @@
               ]
             ]
           }
-        ]
-      },
-      {
-        "id": "winter-year-end",
-        "title": "2026年末〜2027年始のお出かけ・暮らし",
-        "entries": [
-          {
-            "id": "winter-oguni",
-            "title": "大晦日の小國神社：師走大祓式と除夜祭",
-            "summary": "神社の恒例案内では、毎年12月31日15時に師走大祓式が始まり、事前申込みなしで参列できます。引き続き拝殿で除夜祭が行われます。最新の集合場所や変更は神社でご確認ください。 12月31日の秋葉バス「小國神社開運線」はDダイヤです。小國神社前を出るのは13:00の1便だけなので、15:00の師走大祓式に参列する場合は、この路線で帰ることはできません。帰りの交通手段を先に確かめてください。",
-            "links": [
-              [
-                "小國神社公式の大祓案内",
-                "https://www.okunijinja.or.jp/ooharae/"
-              ],
-              [
-                "秋葉バスの12月運行カレンダー（PDF）",
-                "https://akihabus.sakura.ne.jp/okunijinja_calendar_2026fall.pdf"
-              ],
-              [
-                "秋葉バスのDダイヤ時刻表（PDF）",
-                "https://akihabus.sakura.ne.jp/20261001_okunijinjaline.pdf"
-              ],
-              [
-                "初詣のバス・帰りの最終便（2027年1月1日〜11日）",
-                "/guide/okuni-jinja-hatsumode/"
-              ]
-            ]
-          },
-          {
-            "id": "winter-closures",
-            "title": "森町立図書館と森町文化会館：12月28日〜翌年1月4日休館",
-            "summary": "両施設の通常の年末年始休館日です。臨時変更や休館後の開館日は、それぞれの施設の案内をご確認ください。町役場の業務日程ではありません。",
-            "links": [
-              [
-                "森町立図書館の利用案内",
-                "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/toshokan/916.html"
-              ],
-              [
-                "森町文化会館の利用案内",
-                "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/bunkakaikan/bunka/904.html"
-              ]
-            ]
-          },
-          {
-            "id": "winter-waste",
-            "title": "中遠クリーンセンター・中遠広域粗大ごみ処理施設：12月29日〜翌年1月3日は直接搬入不可",
-            "summary": "共用する2施設について、袋井市の2026年末年始搬入表で確認しました。森町の地区集積所の収集日とは別です。集積所に出す場合は町の地区別カレンダーをご確認ください。",
-            "links": [
-              [
-                "袋井市のごみ処理施設・年末年始搬入表",
-                "https://www.city.fukuroi.shizuoka.jp/soshiki/31/gomi/11394.html"
-              ],
-              [
-                "森町の収集日カレンダー",
-                "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/juminseikatsuka/seikatsukankyokakari/1/1/692.html"
-              ]
-            ]
-          }
-        ]
+        ],
+        "archive": true
       }
-    ]
+    ],
+    "events_checked_at": "2026-12-29"
   }
 }

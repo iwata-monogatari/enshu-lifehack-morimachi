@@ -194,7 +194,7 @@ def freshness_section(stats: dict) -> str:
         '<a class="btn" href="https://www.town.morimachi.shizuoka.jp/" target="_blank" '
         'rel="noopener" data-track-click="official_link_click">森町役場の公式サイトを見る</a>'
         '<p><a href="/life/play-out/hatsumode-hatsuuri-2027/">森町の初詣・初売り2027｜小國神社は駅前の無料駐車場からバスで →</a></p>'
-        '<p><a href="/updates/#winter-2026">森町のクリスマス・年末年始のお知らせ（2026〜2027年） →</a></p>'
+        '<p><a href="/updates/#winter-2026">森町の年末年始イベント・休館とごみの持ち込み（2026〜2027年） →</a></p>'
         '<p><a href="/updates/">申込み・施設予約などの更新記録を見る（2026年10月8日確認） →</a></p>'
         "</section>")
 
@@ -304,8 +304,8 @@ def build() -> str:
 <a class="to-urgent" href="#urgent-title">急ぎの相談先</a>
 </nav>
 {emergency_section()}
-<aside class="home-winter" data-until="2027-01-05T00:00:00+09:00">
-<a href="/updates/#winter-2026" data-track-click="home_winter_2026"><span>2026年末〜2027年始</span><strong>ごみの持ち込み・施設の休館・初詣</strong><span aria-hidden="true">→</span></a>
+<aside class="home-winter" data-until="2027-01-18T00:00:00+09:00">
+<a href="/updates/#winter-2026" data-track-click="home_winter_2026"><span>2026〜2027年</span><strong>年末年始のイベント｜除夜の鐘・餅焼き・初詣</strong><span>休館・ごみの持ち込み</span><span aria-hidden="true">→</span></a>
 </aside>
 
 <section class="family-guide" aria-labelledby="family-title">
@@ -360,6 +360,7 @@ def build() -> str:
 <h2 id="weekend-events-title">今週末のイベント</h2>
 <p data-weekend-status aria-live="polite">最新の開催情報は下のイベント一覧からご確認ください。</p>
 <ul data-weekend-list></ul>
+<p data-until="2027-01-18T00:00:00+09:00"><a href="/updates/#winter-2026">森町の年末年始イベントを日付順に見る →</a></p>
 <p><a href="https://enshu-lifehack.com/weekend-events/#morimachi">遠州の週末イベント</a> ／ <a href="/events/annual-calendar/">森町の年間イベントカレンダー</a></p>
 </section>
 <script defer src="https://enshu-lifehack.com/weekend-events.js"></script>

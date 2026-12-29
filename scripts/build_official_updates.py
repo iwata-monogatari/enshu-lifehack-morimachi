@@ -32,18 +32,33 @@ def seasonal_section(doc):
         return ''
     def seasonal_link(label, href):
         return f'<a href="{esc(href, quote=True)}">{esc(label)}</a>'
-    groups = []
+    groups, jumps = [], []
     for group in seasonal['groups']:
+        if group.get('label'):
+            jumps.append(seasonal_link(group['label'], '#' + group['id']))
         rows = []
         for row in group['entries']:
-            links = ' ／ '.join(seasonal_link(label, href) for label, href in row['links'])
-            rows.append(f'<li id="{esc(row["id"])}"><strong>{esc(row["title"])}</strong><p>{esc(row["summary"])}</p><p class="mini">{links}</p></li>')
-        groups.append(f'<h3 id="{esc(group["id"])}">{esc(group["title"])}</h3><ul>{"".join(rows)}</ul>')
-    date = esc(seasonal['checked_at'])
+            links = ''.join(seasonal_link(label, href) for label, href in row['links'])
+            where = f'<p class="venue">{esc(row["place"])}</p>' if row.get('place') else ''
+            when = f'<p class="when">{esc(row["when"])}<span>{esc(row["hours"])}</span></p>' if row.get('when') else ''
+            rows.append(f'<li id="{esc(row["id"])}">{when}<div><h3>{esc(row["title"])}</h3>{where}'
+                        f'<p>{esc(row["summary"])}</p><p class="sources">{links}</p></div></li>')
+        heading = f'<h2 id="{esc(group["id"])}">{esc(group["title"])}</h2>'
+        body = '<ul class="winter-list">' + ''.join(rows) + '</ul>'
+        if group.get('archive'):
+            groups.append(f'<details id="{esc(group["id"])}"><summary>{esc(group["title"])}</summary>{body}</details>')
+        else:
+            groups.append(heading + body)
+    jumps.append(seasonal_link('初詣・初売り', '/life/play-out/hatsumode-hatsuuri-2027/'))
+    date = esc(seasonal['events_checked_at'])
+    title, sep, years = seasonal['title'].partition('（')
+    year_label = f'<span>{esc(sep + years)}</span>' if sep else ''
     return (f'<section id="winter-2026" aria-labelledby="winter-2026-title">'
-            f'<h2 id="winter-2026-title">{esc(seasonal["title"])}</h2><p>{esc(seasonal["intro"])}</p>'
+            f'<h1 id="winter-2026-title">{esc(title)}{year_label}</h1><p class="lead">{esc(seasonal["intro"])}</p>'
+            f'<p class="mini">イベント情報は<time datetime="{date}">{date[:4]}年{int(date[5:7])}月{int(date[8:])}日</time>に確認。お出かけ前に各主催者の最新案内をご覧ください。</p>'
+            f'<nav aria-label="年末年始の案内">{"".join(jumps)}</nav>'
             + ''.join(groups)
-            + f'<p class="mini">この欄の公式情報確認：<time datetime="{date}">{date}</time>。変更・空き状況は各公式案内でご確認ください。</p></section>')
+            + f'<p class="mini">休館・ごみとクリスマス行事の確認日　{esc(seasonal["checked_at"])}</p></section>')
 
 
 def main():
@@ -73,20 +88,22 @@ def main():
     cards = ''.join(item(e, True, collection_date=date) for e in entries)
     seasonal = seasonal_section(doc)
     if seasonal:
-        desc = '静岡県森町の2026年クリスマス行事と2026〜2027年末年始の休館・ごみ搬入、町の手続きに関わる公式情報を出典付きで整理します。'
+        desc = '静岡県森町の2026年末〜2027年始のイベントを日付順に紹介。文化会館のイルミネーション、大洞院の除夜の鐘と餅焼き、小國神社の田遊祭、初詣バスの最終便、年末年始の休館やごみ搬入も確認できます。'
+    review_heading = 'h2' if seasonal else 'h1'
+    page_style = STYLE.replace('20261008', '20261229') if seasonal else STYLE
     html = f'''<!doctype html><html lang="ja"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(doc["seasonal"]["title"]) if seasonal else "森町公式情報の更新まとめ｜2026年10月確認"} | 森町ライフハック</title>
 <meta name="description" content="{desc}"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://morimachi.enshu-lifehack.com/updates/">
-<!-- PART:head-css:START -->{parts['head-css']}<!-- PART:head-css:END -->{STYLE}</head>
+<!-- PART:head-css:START -->{parts['head-css']}<!-- PART:head-css:END -->{page_style}</head>
 <body class="hub"><!-- PART:header:START -->{parts['header']}<!-- PART:header:END -->
 <main><div class="wrap"><p class="breadcrumb"><a href="/">森町ライフハック</a> ／ 公式情報の更新まとめ</p>
-<section class="hero"><h1>森町公式情報の更新まとめ</h1>
+{seasonal}
+<section class="hero"><{review_heading}>森町公式情報の更新まとめ</{review_heading}>
 <p class="lead">2026年10月8日に確認した、暮らしと手続きに関わる{len(entries)}件の更新情報です。</p>
 <p>森町公式サイトを出典とする非公式の案内です。対象年度・申込期限・利用条件は、各項目の公式ページで最終確認してください。</p>
 <p>確認日：<time datetime="{date}">{date}</time> ／ 終了した募集や催しも、確認時点の記録として掲載しています。</p></section>
-{seasonal}
 <section aria-labelledby="reviewed-updates"><h2 id="reviewed-updates">今回確認した変更と新しい案内</h2><div class="official-update-list">{cards}</div></section>
 <section><h2>確認の範囲</h2><p>公式サイトのサイトマップと前回の取得台帳を比較し、新しいページや更新候補から掲載内容に関わる情報を読み直しました。上の{len(entries)}項目を今回の掲載更新に反映しています。全公式ページの制度内容を一括して確認済みにしたものではありません。</p>
 <p>同じ案内が複数のURLに掲載される場合があります。公開日・更新日と申込期間は別のものなので、期限は本文の記載を確認してください。</p></section>
