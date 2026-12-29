@@ -272,10 +272,20 @@ def winter_highlights() -> str:
             image = (f'<img src="{esc(photo["src"])}" alt="{esc(photo["alt"])}" '
                      'width="480" height="320" decoding="async">')
             credits.append(f'<a href="{esc(photo["source"])}">{esc(photo["subject"])}</a>')
-        links.append(
-            f'<a{photo_class} href="/updates/#{key}" data-until="{until}T00:00:00+09:00">{image}'
-            f'<b>{esc(date)}</b><strong>{esc(label)}</strong><span>{esc(hours)}</span></a>'
-        )
+        timing = f'data-until="{until}T00:00:00+09:00"'
+        text = f'<b>{esc(date)}</b><strong>{esc(label)}</strong><span>{esc(hours)}</span>'
+        if preview := event.get("preview"):
+            # 公式oEmbedのサムネイルは提供元へのリンクに限定し、行事の詳細リンクと区別する。
+            links.append(
+                f'<div class="with-preview" {timing}>'
+                f'<a class="preview-link" href="{esc(preview["url"])}" aria-label="{esc(preview["title"])}">'
+                f'<img src="{esc(preview["thumbnail"])}" alt="{esc(preview["alt"])}" '
+                'width="600" height="250" decoding="async" loading="lazy">'
+                '<small>神社公式 ↗</small></a>'
+                f'<a class="event-link" href="/updates/#{key}">{text}</a></div>'
+            )
+        else:
+            links.append(f'<a{photo_class} href="/updates/#{key}" {timing}>{image}{text}</a>')
     return f"""<aside class="home-winter" aria-labelledby="winter-title" data-until="2027-01-18T00:00:00+09:00">
 <h2 id="winter-title">年末年始のイベント <span>2026〜2027年</span></h2>
 <div class="winter-shrine" data-until="2027-01-12T00:00:00+09:00">
@@ -331,7 +341,7 @@ def build() -> str:
 <link rel="stylesheet" href="/assets/home-blog.css?v=20261026festival">
 {CSS}
 <link rel="stylesheet" href="/assets/search-tools.css?v=20260806a">
-<link rel="stylesheet" href="/assets/home-guide.css?v=20261229daitoin">
+<link rel="stylesheet" href="/assets/home-guide.css?v=20261229taasobi">
 </head>
 <body class="hub home">
 <!-- PART:header:START -->{PARTS['header']}<!-- PART:header:END -->

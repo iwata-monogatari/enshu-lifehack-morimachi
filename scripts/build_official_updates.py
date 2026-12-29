@@ -42,7 +42,13 @@ def seasonal_section(doc):
             where = f'<p class="venue">{esc(row["place"])}</p>' if row.get('place') else ''
             when = f'<p class="when">{esc(row["when"])}<span>{esc(row["hours"])}</span></p>' if row.get('when') else ''
             figure = photo_class = ''
-            if photo := row.get('photo'):
+            if preview := row.get('preview'):
+                photo_class = ' class="with-photo"'
+                figure = (f'<figure><a href="{esc(preview["url"])}">'
+                          f'<img src="{esc(preview["thumbnail"])}" alt="{esc(preview["alt"])}" '
+                          'width="600" height="250" loading="lazy" decoding="async">'
+                          f'<small>{esc(preview["title"])} ↗</small></a></figure>')
+            elif photo := row.get('photo'):
                 photo_class = ' class="with-photo"'
                 figure = (f'<figure><img src="{esc(photo["src"])}" alt="{esc(photo["alt"])}" '
                           'width="480" height="320" loading="lazy" decoding="async">'
