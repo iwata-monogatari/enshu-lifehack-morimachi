@@ -43,10 +43,14 @@
 
 ## ブログ
 
-- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（662本）
+- [森町ブログ](https://morimachi.enshu-lifehack.com/blog/): 運営者・大石浩之が公表情報を確認しながら書く森町の暮らしの記事（666本）
 
 ### 新着記事
 
+- 2027-01-02 [特別支援教育732.4万円と支援員20人](https://morimachi.enshu-lifehack.com/blog/20270102-morimachi-tokubetsu-shien/)
+- 2027-01-02 [ときわこども園給付1億3,831万円](https://morimachi.enshu-lifehack.com/blog/20270102-morimachi-tokiwa-kodomoen/)
+- 2027-01-02 [森林整備1,500万円と意向調査の先](https://morimachi.enshu-lifehack.com/blog/20270102-morimachi-shinrin-seibi/)
+- 2027-01-02 [樹園地再編978万円は向天方と中川](https://morimachi.enshu-lifehack.com/blog/20270102-morimachi-juenchi-saisei/)
 - 2027-01-01 [多文化共生660.5万円と翻訳機器2台](https://morimachi.enshu-lifehack.com/blog/20270101-morimachi-tabunka-kyosei/)
 - 2027-01-01 [二地域居住3事業に1,358.5万円](https://morimachi.enshu-lifehack.com/blog/20270101-morimachi-nichiiki-kyoju/)
 - 2027-01-01 [GIGA第2期1,236.7万円の内訳](https://morimachi.enshu-lifehack.com/blog/20270101-morimachi-giga-school/)
@@ -55,10 +59,6 @@
 - 2026-12-31 [林道の橋点検と整備に2,888.5万円](https://morimachi.enshu-lifehack.com/blog/20261231-morimachi-rindo-kyoryo-tenken/)
 - 2026-12-31 [瓦屋根の耐風改修は上限55.2万円](https://morimachi.enshu-lifehack.com/blog/20261231-morimachi-kawara-taihu/)
 - 2026-12-31 [移住就業支援120万円は世帯1件分の予算](https://morimachi.enshu-lifehack.com/blog/20261231-morimachi-iju-shugyo-shien/)
-- 2026-12-30 [図書館指定管理2,474.4万円と休館日](https://morimachi.enshu-lifehack.com/blog/20261230-morimachi-toshokan-shiteikanri/)
-- 2026-12-30 [三倉の地籍調査0.31k㎡に2,372万円](https://morimachi.enshu-lifehack.com/blog/20261230-morimachi-mikura-chiseki/)
-- 2026-12-30 [文化会館舞台照明4,994万円の更新](https://morimachi.enshu-lifehack.com/blog/20261230-morimachi-bunka-kaikan-shomei/)
-- 2026-12-30 [天方避難所備品480.7万円と防災倉庫](https://morimachi.enshu-lifehack.com/blog/20261230-morimachi-amagata-hinanjo-bihin/)
 
 - [全記事索引](https://morimachi.enshu-lifehack.com/llms-full.txt)
 
